@@ -13,7 +13,7 @@
 <link rel="canonical" href="https://dotfleet.co.tz/">
 <meta property="og:url" content="https://dotfleet.co.tz/">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"AutoWash","name":"dot.fleet","alternateName":"dot.fleet Mobile car & fleet care","description":"Mobile car washing and detailing in Dodoma. We come to your office, home or fleet yard.","url":"https://dotfleet.co.tz/","logo":"https://dotfleet.co.tz/logo-navy.png","image":"https://dotfleet.co.tz/icon-512.png","telephone":"+255676001788","email":"info@dotfleet.co.tz","priceRange":"TZS 16,000 - 130,000","address":{"@type":"PostalAddress","addressLocality":"Dodoma","addressCountry":"TZ"},"areaServed":{"@type":"City","name":"Dodoma"},"paymentAccepted":"Mobile money, Bank transfer, Cash","currenciesAccepted":"TZS"}
+{"@context":"https://schema.org","@type":"AutoWash","name":"dot.fleet","alternateName":"dot.fleet Mobile car & fleet care","description":"Mobile car washing and detailing in Dodoma. We come to your office, home or fleet yard.","url":"https://dotfleet.co.tz/","logo":"https://dotfleet.co.tz/logo-navy.png","image":"https://dotfleet.co.tz/icon-512.png","telephone":"+255676001788","email":"info@dotfleet.co.tz","priceRange":"TZS 10,000 - 130,000","address":{"@type":"PostalAddress","addressLocality":"Dodoma","addressCountry":"TZ"},"areaServed":{"@type":"City","name":"Dodoma"},"paymentAccepted":"Mobile money, Bank transfer, Cash","currenciesAccepted":"TZS"}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -86,6 +86,31 @@ nav a:hover{color:var(--orange)}
 .card h3{font-size:22px;color:var(--navy)}
 .price{font-family:Poppins,sans-serif;font-weight:700;font-size:32px;color:var(--navy);white-space:nowrap}
 .card ul{margin:0;padding-left:20px;display:grid;gap:6px;color:#33434F}
+.card ul.plist{list-style:none;padding:0;gap:8px;color:var(--navy)}
+.plist li{display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-bottom:1px dashed var(--line);padding-bottom:8px}
+.plist b{font-family:Poppins,sans-serif;font-size:21px;white-space:nowrap}
+
+/* booking builder */
+.book{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px;align-items:start}
+.book form{border:1px solid var(--line)}
+.vrow{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:14px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.vrow:first-of-type{padding-top:0}
+.vname{font-weight:600;color:var(--navy)}
+.vprice{font-size:15px;color:var(--muted)}
+.step{display:inline-flex;align-items:center;border:1.5px solid var(--navy);border-radius:999px;overflow:hidden}
+.step button{width:44px;height:44px;border:0;background:#fff;color:var(--navy);font:700 22px Inter,sans-serif;cursor:pointer}
+.step button:disabled{color:#B9C8D3;cursor:default}
+.step output{min-width:34px;text-align:center;font-weight:700;color:var(--navy)}
+.vline{min-width:110px;text-align:right;font-weight:600;color:var(--navy);white-space:nowrap}
+.total{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding-top:6px}
+.total span{font-weight:600;color:var(--navy)}
+.total b{font-family:Poppins,sans-serif;font-size:30px;color:var(--navy);white-space:nowrap}
+.side{background:var(--navy);color:#fff;border-radius:20px;padding:clamp(22px,3vw,32px);display:grid;gap:14px}
+.side h3{font-size:22px;color:#fff}
+.side p{color:#D6E4EE}
+.side a{color:var(--orange);font-weight:600}
+@media(max-width:860px){.book{grid-template-columns:1fr}}
+@media(max-width:520px){.vrow{grid-template-columns:minmax(0,1fr) auto}.vline{grid-column:1/-1;text-align:left;min-width:0;font-size:15px;color:var(--muted)}}
 .card .btn{margin-top:auto}
 .tag{position:absolute;top:-14px;left:28px;background:var(--orange);color:var(--navy);font-size:13px;font-weight:700;padding:5px 12px;border-radius:999px}
 
@@ -142,6 +167,7 @@ footer{background:var(--navy2);color:#D6E4EE;padding:56px 0 28px}
 <a href="#top" aria-label="dot.fleet home"><img src="logo-navy.png" alt="dot.fleet – Mobile car and fleet care" width="640" height="202"></a>
 <nav aria-label="Main">
 <a href="#services" data-i18n="navServices">Services</a>
+<a href="#book" data-i18n="navBook">Book</a>
 <a href="#fleets" data-i18n="navFleets">For fleets</a>
 <a href="#how" data-i18n="navHow">How it works</a>
 <a href="#contact" data-i18n="navContact">Contact</a>
@@ -188,14 +214,17 @@ footer{background:var(--navy2);color:#D6E4EE;padding:56px 0 28px}
 <div class="cards">
 <article class="card">
 <h3 data-i18n="c1Title">Normal wash</h3>
-<p class="price">TZS 16,000</p>
+<ul class="plist">
+<li><span data-i18n="pCar">Car (saloon, SUV)</span><b>TZS 16,000</b></li>
+<li><span data-i18n="pMoto">Motorcycle</span><b>TZS 10,000</b></li>
+</ul>
 <!-- Edit these lists to match exactly what each service includes -->
 <ul>
 <li data-i18n="c1a">Exterior wash and hand dry</li>
 <li data-i18n="c1b">Tyres and rims cleaned</li>
-<li data-i18n="c1c">Interior vacuum and dashboard wipe</li>
+<li data-i18n="c1c">Cars: interior vacuum and dashboard wipe</li>
 </ul>
-<a class="btn btn-navy wa" data-svc="c1Title" href="#contact" data-i18n="c1Btn">Book a wash</a>
+<a class="btn btn-navy" data-pick="car" href="#book" data-i18n="c1Btn">Book a wash</a>
 </article>
 <article class="card pop">
 <span class="tag" data-i18n="c2Tag">Full care</span>
@@ -207,7 +236,7 @@ footer{background:var(--navy2);color:#D6E4EE;padding:56px 0 28px}
 <li data-i18n="c2c">Polish and wax for a lasting shine</li>
 <li data-i18n="c2d">Engine bay cleaning</li>
 </ul>
-<a class="btn btn-navy wa" data-svc="c2Title" href="#contact" data-i18n="c2Btn">Book detailing</a>
+<a class="btn btn-navy" data-pick="detail" href="#book" data-i18n="c2Btn">Book detailing</a>
 </article>
 <article class="card alt">
 <h3 data-i18n="c3Title">Fleet contract</h3>
@@ -219,6 +248,41 @@ footer{background:var(--navy2);color:#D6E4EE;padding:56px 0 28px}
 </ul>
 <a class="btn btn-outline" href="#fleets" data-i18n="c3Btn">Get a quote</a>
 </article>
+</div>
+</div>
+</section>
+
+<section id="book" class="band" style="background:var(--soft)">
+<div class="wrap">
+<div class="head">
+<p class="label" data-i18n="bkLabel">Book a wash</p>
+<h2 data-i18n="bkH2">Choose your vehicles</h2>
+<p data-i18n="bkSub">Add each type of vehicle and how many. You will see the estimated total, then send the booking to us on WhatsApp.</p>
+</div>
+<div class="book">
+<form id="bookform" novalidate>
+<div id="vrows"></div>
+<div class="total"><span data-i18n="bkTotal">Estimated total</span><b id="btotal">TZS 0</b></div>
+<label><span data-i18n="bkWhere">Location (office, area or landmark)</span><input id="b-where" autocomplete="street-address" required></label>
+<div class="row">
+<label><span data-i18n="bkDate">Preferred date</span><input id="b-date" type="date"></label>
+<label><span data-i18n="bkTime">Time</span>
+<select id="b-time">
+<option value="m" data-i18n="tmM">Morning</option>
+<option value="a" data-i18n="tmA">Afternoon</option>
+<option value="f" data-i18n="tmF">Any time</option>
+</select></label>
+</div>
+<label><span data-i18n="bkName">Your name</span><input id="b-name" autocomplete="name"></label>
+<p class="err" id="b-err" role="alert" hidden></p>
+<button class="btn btn-navy" type="submit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg><span data-i18n="bkSend">Send booking on WhatsApp</span></button>
+<p class="note" data-i18n="bkNote">This opens WhatsApp with your booking filled in. Press send there and we will confirm the time with you.</p>
+</form>
+<aside class="side">
+<h3 data-i18n="sdH">Many vehicles?</h3>
+<p data-i18n="sdP">For 5 or more vehicles, or regular washing for an office or company, ask for a fleet contract with one monthly invoice.</p>
+<a href="#fleets" data-i18n="sdA">Request a fleet quote →</a>
+</aside>
 </div>
 </div>
 </section>
@@ -314,17 +378,32 @@ const WHATSAPP = '255676001788';   // your WhatsApp number: country code 255, th
 const EMAIL = 'info@dotfleet.co.tz';                  // e.g. 'info@dotfleet.co.tz' – leave empty to hide the email line
 /* ============================================================== */
 
+/* ===== PRICES for the booking section =====
+   To add a vehicle type, copy one line and change the id, names and price.
+   en = English name, sw = Swahili name, price = TZS per vehicle */
+const SERVICES = [
+  { id: 'car',    en: 'Normal wash – car (saloon, SUV)', sw: 'Kuosha kawaida – gari (saloon, SUV)', price: 16000 },
+  { id: 'moto',   en: 'Normal wash – motorcycle',        sw: 'Kuosha kawaida – pikipiki',           price: 10000 },
+  { id: 'detail', en: 'Detailing – car',                 sw: 'Detailing – gari',                    price: 130000 },
+];
+/* ========================================== */
+
 const T = {
   sw: {
-    navServices:'Huduma', navFleets:'Kwa taasisi', navHow:'Inavyofanya kazi', navContact:'Mawasiliano',
+    navServices:'Huduma', navBook:'Weka miadi', navFleets:'Kwa taasisi', navHow:'Inavyofanya kazi', navContact:'Mawasiliano',
     heroLabel:'Usafi wa magari popote ulipo, Dodoma', heroH1:'We come to you.',
     heroLead:'Tunaosha na kufanya detailing ya magari ofisini, nyumbani au kwenye yadi ya magari yako. Tunakuja na maji, umeme na vifaa vyetu wenyewe, hivyo gari lako linasafishwa wakati wewe unaendelea na kazi.',
     bookWa:'Weka miadi kwa WhatsApp', bookWa2:'Weka miadi kwa WhatsApp', bookWa3:'Weka miadi kwa WhatsApp', fleetQuote:'Omba bei kwa magari ya taasisi',
     t1:'Tunakuja ulipo', t2:'Maji na umeme wetu wenyewe', t3:'Ankara na risiti', t4:'Lipa kwa simu (mobile money)',
     svcLabel:'Huduma na bei', svcH2:'Bei wazi, hakuna mshangao', svcSub:'Bei ni kwa kila gari, mahali ulipo ndani ya Dodoma.',
-    c1Title:'Kuosha kawaida', c1a:'Kuosha nje na kukausha kwa mkono', c1b:'Kusafisha matairi na rimu', c1c:'Kuvuta vumbi ndani na kufuta dashibodi', c1Btn:'Weka miadi',
+    c1Title:'Kuosha kawaida', c1a:'Kuosha nje na kukausha kwa mkono', c1b:'Kusafisha matairi na rimu', c1c:'Magari: kuvuta vumbi ndani na kufuta dashibodi', pCar:'Gari (saloon, SUV)', pMoto:'Pikipiki', c1Btn:'Weka miadi',
     c2Tag:'Usafi kamili', c2Title:'Detailing', c2a:'Kila kitu kilicho kwenye kuosha kawaida', c2b:'Usafi wa ndani kwa kina: viti, mikeka na mazulia', c2c:'Polish na wax kwa kung’aa kwa muda mrefu', c2d:'Kusafisha sehemu ya injini', c2Btn:'Weka miadi ya detailing',
     c3Title:'Mkataba wa taasisi', c3Price:'Kwa makubaliano', c3a:'Kuosha kila wiki au kila mwezi kwenye yadi yenu', c3b:'Ankara moja kwa mwezi kwa magari yote', c3c:'Kumbukumbu ya usafi kwa kila gari', c3Btn:'Omba bei',
+    bkLabel:'Weka miadi', bkH2:'Chagua magari yako', bkSub:'Ongeza kila aina ya chombo na idadi yake. Utaona jumla ya makadirio, kisha tutumie miadi kwa WhatsApp.',
+    bkTotal:'Jumla ya makadirio', bkWhere:'Mahali (ofisi, eneo au alama maarufu)', bkDate:'Tarehe unayopendelea', bkTime:'Muda',
+    tmM:'Asubuhi', tmA:'Mchana', tmF:'Muda wowote', bkName:'Jina lako', bkSend:'Tuma miadi kwa WhatsApp',
+    bkNote:'Hii itafungua WhatsApp ikiwa na miadi yako. Bonyeza tuma huko, nasi tutathibitisha muda pamoja nawe.',
+    sdH:'Magari mengi?', sdP:'Kwa magari 5 au zaidi, au usafi wa kudumu kwa ofisi au kampuni, omba mkataba wa taasisi wenye ankara moja kwa mwezi.', sdA:'Omba bei kwa magari ya taasisi →',
     flLabel:'Kwa wizara, taasisi na makampuni', flH2:'Magari safi bila madereva kuondoka',
     flBody:'Tunaosha magari yenu ya ofisi kwenye maegesho yenu wakati yanasubiri safari. Madereva hawapotezi muda kwenye foleni ya car wash, na mnapata ankara moja wazi mwisho wa mwezi.',
     fl1:'Ratiba ya kudumu: kila wiki, kila wiki mbili au kila mwezi', fl2:'Kumbukumbu kwa kila gari: namba ya usajili, tarehe na huduma', fl3:'Nukuu za bei, ankara na risiti rasmi',
@@ -342,8 +421,8 @@ const T = {
   }
 };
 const MSG = {
-  en: {hello:'Hello dot.fleet, I would like to book', generic:'a car wash', quote:'Fleet quote request', org:'Institution', name:'Contact person', phone:'Phone', count:'Number of vehicles', freq:'Frequency'},
-  sw: {hello:'Habari dot.fleet, ningependa kuweka miadi ya', generic:'kuosha gari', quote:'Ombi la bei kwa magari ya taasisi', org:'Taasisi', name:'Mtu wa kuwasiliana', phone:'Simu', count:'Idadi ya magari', freq:'Mara ngapi'}
+  en: {hello:'Hello dot.fleet, I would like to book', generic:'a car wash', quote:'Fleet quote request', org:'Institution', name:'Contact person', phone:'Phone', count:'Number of vehicles', freq:'Frequency', book:'Hello dot.fleet, I would like to book:', total:'Estimated total', where:'Location', date:'Date', time:'Time', you:'Name', errNone:'Please add at least one vehicle.', errWhere:'Please tell us the location.', less:'Remove one', more:'Add one', each:'each'},
+  sw: {hello:'Habari dot.fleet, ningependa kuweka miadi ya', generic:'kuosha gari', quote:'Ombi la bei kwa magari ya taasisi', org:'Taasisi', name:'Mtu wa kuwasiliana', phone:'Simu', count:'Idadi ya magari', freq:'Mara ngapi', book:'Habari dot.fleet, ningependa kuweka miadi:', total:'Jumla ya makadirio', where:'Mahali', date:'Tarehe', time:'Muda', you:'Jina', errNone:'Tafadhali ongeza angalau chombo kimoja.', errWhere:'Tafadhali tuambie mahali.', less:'Punguza moja', more:'Ongeza moja', each:'kila kimoja'}
 };
 
 const nodes = [...document.querySelectorAll('[data-i18n]')];
@@ -362,12 +441,89 @@ function setLinks() {
   });
 }
 
+const qty = {};
+SERVICES.forEach(s => { qty[s.id] = 0; });
+const tzs = n => 'TZS ' + n.toLocaleString('en-US');
+const vrows = document.getElementById('vrows');
+
+function renderBook() {
+  const m = MSG[lang];
+  vrows.innerHTML = '';
+  SERVICES.forEach(s => {
+    const row = document.createElement('div');
+    row.className = 'vrow';
+    const name = lang === 'sw' ? s.sw : s.en;
+    row.innerHTML =
+      '<div><div class="vname"></div><div class="vprice"></div></div>' +
+      '<div class="step"><button type="button" class="less"></button><output aria-live="polite"></output><button type="button" class="more"></button></div>' +
+      '<div class="vline"></div>';
+    row.querySelector('.vname').textContent = name;
+    row.querySelector('.vprice').textContent = tzs(s.price) + ' ' + m.each;
+    const less = row.querySelector('.less'), more = row.querySelector('.more');
+    less.textContent = '−'; more.textContent = '+';
+    less.setAttribute('aria-label', m.less + ': ' + name);
+    more.setAttribute('aria-label', m.more + ': ' + name);
+    less.addEventListener('click', () => { if (qty[s.id] > 0) { qty[s.id]--; update(); } });
+    more.addEventListener('click', () => { if (qty[s.id] < 99) { qty[s.id]++; update(); } });
+    row.dataset.id = s.id;
+    vrows.appendChild(row);
+  });
+  update();
+}
+
+function update() {
+  let total = 0;
+  vrows.querySelectorAll('.vrow').forEach(row => {
+    const s = SERVICES.find(x => x.id === row.dataset.id);
+    const q = qty[s.id];
+    total += q * s.price;
+    row.querySelector('output').textContent = q;
+    row.querySelector('.less').disabled = q === 0;
+    row.querySelector('.vline').textContent = q ? tzs(q * s.price) : '';
+  });
+  document.getElementById('btotal').textContent = tzs(total);
+}
+
+document.querySelectorAll('[data-pick]').forEach(a => a.addEventListener('click', () => {
+  const id = a.dataset.pick;
+  if (qty[id] === 0) { qty[id] = 1; update(); }
+}));
+
+document.getElementById('bookform').addEventListener('submit', e => {
+  e.preventDefault();
+  const m = MSG[lang];
+  const err = document.getElementById('b-err');
+  const where = document.getElementById('b-where').value.trim();
+  const chosen = SERVICES.filter(s => qty[s.id] > 0);
+  if (!chosen.length) { err.textContent = m.errNone; err.hidden = false; return; }
+  if (!where) { err.textContent = m.errWhere; err.hidden = false; document.getElementById('b-where').focus(); return; }
+  err.hidden = true;
+  let total = 0;
+  const lines = [m.book];
+  chosen.forEach(s => {
+    const q = qty[s.id]; total += q * s.price;
+    lines.push('- ' + q + ' × ' + (lang === 'sw' ? s.sw : s.en) + ' = ' + tzs(q * s.price));
+  });
+  lines.push(m.total + ': ' + tzs(total));
+  lines.push(m.where + ': ' + where);
+  const d = document.getElementById('b-date').value;
+  if (d) lines.push(m.date + ': ' + d);
+  const t = document.getElementById('b-time');
+  lines.push(m.time + ': ' + t.options[t.selectedIndex].textContent);
+  const nm = document.getElementById('b-name').value.trim();
+  if (nm) lines.push(m.you + ': ' + nm);
+  const a = document.createElement('a');
+  a.href = waUrl(lines.join('\n')); a.target = '_blank'; a.rel = 'noopener';
+  document.body.appendChild(a); a.click(); a.remove();
+});
+
 function setLang(l) {
   lang = l === 'sw' ? 'sw' : 'en';
   document.documentElement.lang = lang;
   nodes.forEach(n => { n.textContent = txt(n.dataset.i18n); });
   document.querySelectorAll('.lang button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lang === lang)));
   setLinks();
+  renderBook();
   try { localStorage.setItem('dotfleet-lang', lang); } catch (e) {}
 }
 
