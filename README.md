@@ -1,4 +1,4 @@
-# dot.fleet website – DigitalOcean deployment guide
+# dot.fleet website – Sakurahost deployment guide
 
 A one-page static website (English/Swahili). Bookings and fleet quotes open WhatsApp
 with a pre-filled message, so there is no server, database or payment system to run.
