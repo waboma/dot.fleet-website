@@ -89,6 +89,38 @@ section{min-height:100vh;display:flex;align-items:center;padding:110px 0 80px}
 <section id="hero">
  <div class="wrap">
   <div class="hero">
+   <style>
+.greet{display:flex;align-items:center;gap:14px;max-width:560px;padding:14px 16px 14px 18px;margin-bottom:26px;border-radius:18px;background:linear-gradient(120deg,rgba(242,177,52,.22),rgba(28,167,196,.18));border:1px solid rgba(242,177,52,.55);box-shadow:0 10px 40px rgba(242,177,52,.18);animation:gIn 1s cubic-bezier(.2,.7,.2,1) both}
+.greet[hidden]{display:none}
+.greet .gi{flex:none;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--orange);box-shadow:0 0 22px rgba(242,177,52,.6)}
+.greet strong{display:block;font:700 17px Poppins,sans-serif;color:#fff}
+.greet span{font-size:14px;color:var(--soft)}
+.greet button{flex:none;margin-left:auto;width:44px;height:44px;border-radius:50%;border:0;background:transparent;color:var(--soft);font-size:22px;cursor:pointer}
+.greet button:hover{color:#fff;background:rgba(255,255,255,.08)}
+@keyframes gIn{from{opacity:0;transform:translateY(-16px) scale(.96)}}
+</style>
+<div class="greet" id="greet" role="status" hidden>
+ <div class="gi" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1b1404" stroke-width="2.2" stroke-linecap="round"><path d="M12 2v4M12 18v4M2 12h4M18 12h4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8"/></svg></div>
+ <div><strong id="gT"></strong><span id="gS"></span></div>
+ <button type="button" id="gX" aria-label="Close greeting">×</button>
+</div>
+<script>
+{
+/* Season's greetings: shows 15 Dec 2026 – 15 Jan 2027, then hides itself. Edit dates or text here. */
+const now=new Date(),d=now.getFullYear()*10000+(now.getMonth()+1)*100+now.getDate();
+const FROM=20261215,NEWYEAR=20270101,UNTIL=20270115;
+let closed=false;try{closed=sessionStorage.getItem('df-greet')==='x'}catch(e){}
+if(d>=FROM&&d<=UNTIL){
+ window.DF_SEASON=true;
+ const ny=d>=NEWYEAR,g=document.getElementById('greet'),T=document.getElementById('gT'),S=document.getElementById('gS');
+ const txt=ny?{t:['Happy New Year 2027!','Heri ya Mwaka Mpya 2027!'],s:['Start the year with a clean car. Book your first wash of 2027.','Anza mwaka na gari safi. Agiza usafi wako wa kwanza wa 2027.']}
+            :{t:["Season's greetings from dot.fleet!",'Heri ya sikukuu za mwisho wa mwaka!'],s:['Thank you for being with us in 2026. Wishing you a bright, happy 2027.','Asante kwa kuwa nasi mwaka 2026. Tunakutakia heri na fanaka mwaka 2027.']};
+ T.textContent=txt.t[0];T.dataset.sw=txt.t[1];S.textContent=txt.s[0];S.dataset.sw=txt.s[1];
+ if(!closed)g.hidden=false;
+ document.getElementById('gX').addEventListener('click',()=>{g.hidden=true;try{sessionStorage.setItem('df-greet','x')}catch(e){}});
+}
+}
+</script>
    <div class="kick rv"><i></i><span data-sw="Huduma ya kuosha magari popote ulipo – Dodoma">Mobile car &amp; fleet care in Dodoma</span></div>
    <h1 class="rv">Tunakuja ulipo<span class="dot">.</span><span class="l2" data-sw="Usafi wa gari unaokufuata ulipo.">Car care that comes to you.</span></h1>
    <p class="rv" data-sw="Tunafika nyumbani au kazini kwako na vifaa kamili vya kuosha. Wewe endelea na shughuli zako – gari lako linang'aa.">We arrive at your home or workplace with the full washing kit. You carry on with your day while your car gets its shine back.</p>
@@ -429,6 +461,43 @@ else{
  const orb=new THREE.Mesh(new THREE.SphereGeometry(.2,32,32),new THREE.MeshBasicMaterial({color:0xF2B134}));
  const orbL=new THREE.PointLight(0xF2B134,2,6);orb.add(orbL);scene.add(orb);
 
+
+ /* ---- season: glowing 2027 + fireworks (only while the greeting is on) ---- */
+ const season=window.DF_SEASON?(()=>{
+  const cv=document.createElement('canvas');cv.width=1024;cv.height=420;const cx=cv.getContext('2d');
+  const tex=new THREE.CanvasTexture(cv);
+  const draw=()=>{cx.clearRect(0,0,1024,420);cx.textAlign='center';cx.textBaseline='middle';
+   cx.font='800 300px Poppins, Arial, sans-serif';cx.shadowColor='rgba(28,167,196,.9)';cx.shadowBlur=40;
+   const gr=cx.createLinearGradient(0,60,0,360);gr.addColorStop(0,'#ffffff');gr.addColorStop(1,'#F2B134');
+   cx.fillStyle=gr;cx.fillText('2027',512,220);tex.needsUpdate=true};
+  draw();if(document.fonts)document.fonts.ready.then(draw);
+  const spr=new THREE.Sprite(new THREE.SpriteMaterial({map:tex,transparent:true,depthWrite:false,toneMapped:false}));
+  spr.scale.set(3.2,1.31,1);spr.position.set(0,3.4,0);scene.add(spr);
+  const COLS=[new THREE.Color(0xF2B134),new THREE.Color(0x1CA7C4),new THREE.Color(0xffffff)];
+  const P=110,bursts=[];
+  for(let b=0;b<7;b++){
+   const g=new THREE.BufferGeometry(),p=new Float32Array(P*3),c=new Float32Array(P*3);
+   g.setAttribute('position',new THREE.BufferAttribute(p,3));g.setAttribute('color',new THREE.BufferAttribute(c,3));
+   const m=new THREE.PointsMaterial({size:.09,vertexColors:true,transparent:true,opacity:0,blending:THREE.AdditiveBlending,depthWrite:false});
+   const pts=new THREE.Points(g,m);scene.add(pts);bursts.push({g,p,c,m,v:new Float32Array(P*3),age:9});
+  }
+  let next=0,nb=0;
+  function fire(){const B=bursts[nb++%bursts.length],ox=(Math.random()-.5)*8,oy=4.2+Math.random()*2.2,oz=(Math.random()-.5)*5;
+   const col=COLS[Math.floor(Math.random()*3)],col2=COLS[Math.floor(Math.random()*3)];
+   for(let i=0;i<P;i++){const u=Math.random()*2-1,a=Math.random()*6.283,r=Math.sqrt(1-u*u),sp=2.2+Math.random()*1.4;
+    B.p[i*3]=ox;B.p[i*3+1]=oy;B.p[i*3+2]=oz;B.v[i*3]=r*Math.cos(a)*sp;B.v[i*3+1]=u*sp;B.v[i*3+2]=r*Math.sin(a)*sp;
+    const cc=i%3?col:col2;B.c[i*3]=cc.r;B.c[i*3+1]=cc.g;B.c[i*3+2]=cc.b}
+   B.g.attributes.color.needsUpdate=true;B.age=0}
+  return function(dt,el,k){
+   const vis=Math.max(0,1-k*1.2);
+   spr.material.opacity=vis;spr.position.y=3.4+Math.sin(el*1.2)*.12;spr.visible=vis>0.01;
+   if(reduce)return;
+   next-=dt;if(next<=0&&vis>0.05){fire();next=.55+Math.random()*.5}
+   bursts.forEach(B=>{if(B.age>2){B.m.opacity=0;return}B.age+=dt;
+    for(let i=0;i<P;i++){B.v[i*3+1]-=1.6*dt;B.v[i*3]*=.985;B.v[i*3+2]*=.985;B.p[i*3]+=B.v[i*3]*dt;B.p[i*3+1]+=B.v[i*3+1]*dt;B.p[i*3+2]+=B.v[i*3+2]*dt}
+    B.g.attributes.position.needsUpdate=true;B.m.opacity=Math.max(0,1-B.age/1.8)*vis});
+  };
+ })():null;
  /* camera keyframes per section */
  const secs=['hero','services','how','fleet','book'].map($);
  const KD=[[[6.2,2.6,6.4],[-1.7,1.1,0]],[[-6.4,3.2,4.8],[2,.9,0]],[[.5,15,7],[-3,0,0]],[[5.6,1,-5.2],[1.6,1.1,0]],[[2.5,5.5,9.5],[-2.6,.8,0]]];
@@ -468,6 +537,7 @@ else{
    sprayG.attributes.position.needsUpdate=true;
    bubs.forEach(b=>{b.position.y+=b.userData.s*dt;b.position.x+=Math.sin(el+b.userData.s*10)*.002;if(b.position.y>7)b.position.y=-.2});
   }
+  if(season)season(dt,el,k);
   renderer.render(scene,cam);
   if(!reduce||first)requestAnimationFrame(frame);
  }
