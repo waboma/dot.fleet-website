@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>dot.fleet – Mobile car wash in Dodoma</title>
+<meta name="claude:search" content="A one-page illustrated website for dot.fleet, a mobile car and fleet wash in Dodoma. A flat poster-style sunrise scene shows a smiling orange dot washing a black luxury SUV under baobabs, with a dusty-to-clean slider, a road that draws itself through four steps, fleet section, WhatsApp booking and a support chat. Navy, teal and orange, English and Swahili, New Year 2027 greeting. Also: landing page, illustrated business site.">
 <meta name="description" content="dot.fleet: mobile car wash and detailing in Dodoma (car wash in Dodoma, kuosha magari Dodoma). We come to your office, home or fleet yard. Tunakuja ulipo.">
 <meta name="theme-color" content="#0B3C5D">
 <link rel="icon" type="image/png" href="favicon.png">
@@ -20,44 +21,92 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--navy:#0B3C5D;--deep:#041a2b;--teal:#1CA7C4;--orange:#F2B134;--ink:#eef6fa;--soft:#a9c6d6;--glass:rgba(6,34,56,.62);--line:rgba(28,167,196,.28)}
+:root{color-scheme:light;--navy:#0B3C5D;--teal:#1CA7C4;--dteal:#0B7A89;--orange:#F2B134;--sky:#dff3f8;--ink:#0B3C5D;--soft:#3f6680;--white:#fff}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:radial-gradient(120% 90% at 70% 10%,#0e4a70 0%,var(--navy) 35%,var(--deep) 100%) fixed;color:var(--ink);font:16px/1.6 Inter,Arial,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:Poppins,Arial,sans-serif;line-height:1.05;margin:0;letter-spacing:-.01em}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--white);color:var(--ink);font:16px/1.6 Inter,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Poppins,Arial,sans-serif;line-height:1.05;margin:0;letter-spacing:-.015em}
 a{color:inherit}
 .wrap{max-width:1240px;margin:0 auto;padding:0 20px}
-.dot{color:var(--orange)}.t{color:var(--teal)}
-.glass{background:var(--glass);border:1px solid var(--line);border-radius:22px;backdrop-filter:blur(14px) saturate(1.3);-webkit-backdrop-filter:blur(14px) saturate(1.3)}
-.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 24px;border-radius:999px;font:600 16px Poppins,sans-serif;text-decoration:none;border:0;cursor:pointer;transition:transform .25s,box-shadow .25s,background .25s}
-.btn:hover{transform:translateY(-2px)}.btn:focus-visible,button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
-.btn.o{background:var(--orange);color:#1b1404;box-shadow:0 10px 30px rgba(242,177,52,.35)}.btn.g{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.25);color:var(--ink)}
-.rv{opacity:0;transform:perspective(900px) translateY(50px) rotateX(10deg);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 26px;border-radius:999px;font:600 16px Poppins,sans-serif;text-decoration:none;border:0;cursor:pointer;transition:transform .25s,box-shadow .25s}
+.btn:hover{transform:translateY(-3px)}
+.btn.o{background:var(--orange);color:#1d1503;box-shadow:0 8px 0 #c98d17,0 14px 30px rgba(242,177,52,.35)}.btn.o:active{transform:translateY(4px);box-shadow:0 3px 0 #c98d17}
+.btn.n{background:var(--navy);color:#fff;box-shadow:0 8px 0 #06253a}
+.btn.l{background:#fff;color:var(--navy);border:2px solid var(--navy)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.rv{opacity:0;transform:translateY(40px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
 </style>
 </head>
 <body>
 
-<style>
-#scene{position:fixed;inset:0;width:100%;height:100%;z-index:0;display:block}
-#load{position:fixed;left:50%;bottom:28px;transform:translateX(-50%);z-index:5;font-size:13px;color:var(--soft);transition:opacity .6s}
-main,header,footer{position:relative;z-index:1}
-header{position:fixed;top:0;left:0;right:0;z-index:10;transition:background .3s}
-header.s{background:rgba(4,26,43,.78);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-.nav{display:flex;align-items:center;gap:20px;height:68px}
-.logo{font:800 24px Poppins,sans-serif;text-decoration:none;letter-spacing:-.02em}
-.nav nav{display:flex;gap:22px;margin-left:auto}
-.nav nav a{text-decoration:none;font-size:15px;color:var(--soft);transition:color .2s}.nav nav a:hover{color:#fff}
-#lang{min-height:40px;padding:0 14px;border-radius:999px;background:transparent;border:1px solid rgba(255,255,255,.3);color:var(--ink);font:600 13px Inter,sans-serif;cursor:pointer}
-#lang b{color:var(--orange)}
-@media(max-width:820px){.nav nav{display:none}#lang{margin-left:auto}}
-</style>
-<canvas id="scene" aria-hidden="true"></canvas>
-<div id="load">Loading the 3D scene…</div>
+<!-- shared drawings -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <defs>
+  <clipPath id="carClip"><path d="M14,152 L14,104 Q14,92 26,90 L70,86 L104,46 Q110,40 122,40 L372,40 Q384,40 390,48 L414,86 L452,94 Q470,98 470,116 L470,150 Q470,160 460,160 L24,160 Q14,160 14,152 Z"/></clipPath>
+  <linearGradient id="shine" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <symbol id="car" viewBox="0 0 480 200">
+   <linearGradient id="paint" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a4a58"/><stop offset=".35" stop-color="#1a242e"/><stop offset="1" stop-color="#0d141a"/></linearGradient>
+   <ellipse cx="242" cy="196" rx="232" ry="7" fill="#0B3C5D" opacity=".22"/>
+   <path d="M130,35 H362" stroke="#9aa6ae" stroke-width="5" stroke-linecap="round"/>
+   <path d="M150,35 V41 M340,35 V41" stroke="#9aa6ae" stroke-width="4"/>
+   <path d="M14,152 L14,104 Q14,92 26,90 L70,86 L104,46 Q110,40 122,40 L372,40 Q384,40 390,48 L414,86 L452,94 Q470,98 470,116 L470,150 Q470,160 460,160 L24,160 Q14,160 14,152 Z" fill="url(#paint)" stroke="#0a1218" stroke-width="3" stroke-linejoin="round"/>
+   <path d="M78,90 L106,48 L372,46 Q380,46 386,54 L408,90 Z" fill="none" stroke="#d9e1e6" stroke-width="3" stroke-linejoin="round"/>
+   <path d="M82,88 L108,52 L150,50 L150,88Z M160,50 L250,49 L250,88 L160,88Z M260,49 L366,49 Q376,49 382,58 L402,88 L260,88Z" fill="#060b10"/>
+   <path d="M168,53 L196,53 L176,84 L168,84Z M268,53 L296,53 L276,84 L268,84Z" fill="#7fa3b8" opacity=".35"/>
+   <path d="M120,44 H380" stroke="#fff" stroke-width="2" opacity=".25"/>
+   <rect x="20" y="108" width="446" height="3.5" rx="1.75" fill="#d9e1e6"/>
+   <rect x="22" y="124" width="440" height="5" rx="2.5" fill="#1CA7C4"/>
+   <path d="M155,92 V156 M255,92 V156 M352,92 L354,156" stroke="#05090c" stroke-width="2.5"/>
+   <rect x="196" y="98" width="20" height="4" rx="2" fill="#d9e1e6"/><rect x="296" y="98" width="20" height="4" rx="2" fill="#d9e1e6"/>
+   <circle cx="236" cy="142" r="9" fill="#F2B134"/>
+   <rect x="458" y="102" width="12" height="36" rx="3" fill="#c3ccd2"/>
+   <path d="M458,106 H470 M458,113 H470 M458,120 H470 M458,127 H470 M458,134 H470" stroke="#8d989f" stroke-width="1.5"/>
+   <rect x="448" y="96" width="20" height="5" rx="2.5" fill="#f2fbff"/>
+   <rect x="14" y="98" width="10" height="10" rx="2" fill="#e2473b"/>
+   <rect x="68" y="158" width="336" height="9" rx="4" fill="#2b3640"/>
+   <rect x="68" y="158" width="336" height="2.5" fill="#d9e1e6" opacity=".7"/>
+   <g fill="#0B3C5D"><circle cx="100" cy="160" r="38"/><circle cx="384" cy="160" r="38"/></g>
+   <g fill="#e3e9ed"><circle cx="100" cy="160" r="24"/><circle cx="384" cy="160" r="24"/></g>
+   <g stroke="#7d8a93" stroke-width="4" stroke-linecap="round"><path d="M100,140 V180 M83,150 L117,170 M83,170 L117,150"/><path d="M384,140 V180 M367,150 L401,170 M367,170 L401,150"/></g>
+   <g fill="#0B3C5D"><circle cx="100" cy="160" r="6"/><circle cx="384" cy="160" r="6"/></g>
+  </symbol>
+  <symbol id="mud" viewBox="0 0 480 200">
+   <g clip-path="url(#carClip)" fill="#8b6b43">
+    <path d="M20,160 Q60,120 110,140 Q150,118 190,150 Q240,126 290,148 Q340,124 390,146 Q430,128 470,150 L470,165 L20,165Z" opacity=".75"/>
+    <circle cx="70" cy="122" r="11" opacity=".6"/><circle cx="150" cy="112" r="7" opacity=".55"/><circle cx="330" cy="118" r="10" opacity=".55"/><circle cx="410" cy="124" r="8" opacity=".6"/><circle cx="250" cy="70" r="14" opacity=".35"/><circle cx="360" cy="80" r="9" opacity=".35"/>
+    <rect x="0" y="0" width="480" height="200" fill="#c2a578" opacity=".5"/>
+   </g>
+   <g fill="#8b6b43" opacity=".55"><circle cx="100" cy="160" r="33"/><circle cx="384" cy="160" r="33"/></g>
+  </symbol>
+  <symbol id="dotguy" viewBox="0 0 100 100">
+   <circle cx="50" cy="50" r="44" fill="#F2B134"/>
+   <circle cx="36" cy="34" r="10" fill="#fff" opacity=".45"/>
+   <ellipse cx="38" cy="47" rx="5" ry="7" fill="#0B3C5D"/><ellipse cx="62" cy="47" rx="5" ry="7" fill="#0B3C5D"/>
+   <circle cx="40" cy="44" r="1.8" fill="#fff"/><circle cx="64" cy="44" r="1.8" fill="#fff"/>
+   <path d="M36,62 Q50,76 64,62" fill="none" stroke="#0B3C5D" stroke-width="4" stroke-linecap="round"/>
+   <circle cx="28" cy="60" r="5" fill="#e8883a" opacity=".5"/><circle cx="72" cy="60" r="5" fill="#e8883a" opacity=".5"/>
+  </symbol>
+ </defs>
+</svg>
 
+<style>
+header{position:fixed;top:0;left:0;right:0;z-index:20;transition:background .3s,box-shadow .3s}
+header.s{background:rgba(255,255,255,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 2px 20px rgba(11,60,93,.1)}
+.nav{display:flex;align-items:center;gap:22px;height:72px}
+.logo{font:800 26px Poppins,sans-serif;text-decoration:none;letter-spacing:-.02em;color:var(--navy)}
+.logo i{font-style:normal;color:var(--orange)}.logo b{color:var(--teal);font-weight:800}
+.nav nav{display:flex;gap:24px;margin-left:auto}
+.nav nav a{text-decoration:none;font-weight:500;font-size:15px;position:relative}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:3px;border-radius:2px;background:var(--orange);transform:scaleX(0);transition:transform .25s}
+.nav nav a:hover::after{transform:none}
+#lang{min-height:42px;padding:0 14px;border-radius:999px;background:#fff;border:2px solid var(--navy);color:var(--navy);font:600 13px Inter,sans-serif;cursor:pointer}
+#lang b{color:var(--orange)}
+@media(max-width:860px){.nav nav{display:none}#lang{margin-left:auto}}
+</style>
 <header id="top">
  <div class="wrap nav">
-  <a class="logo" href="#hero" aria-label="dot.fleet home">dot<span class="dot">.</span><span class="t">fleet</span></a>
+  <a class="logo" href="#hero" aria-label="dot.fleet home">dot<i>.</i><b>fleet</b></a>
   <nav>
    <a href="#services" data-sw="Huduma">Services</a>
    <a href="#how" data-sw="Jinsi inavyofanya kazi">How it works</a>
@@ -70,195 +119,304 @@ header.s{background:rgba(4,26,43,.78);backdrop-filter:blur(12px);-webkit-backdro
 
 <main>
 <style>
-section{min-height:100vh;display:flex;align-items:center;padding:110px 0 80px}
-#hero .wrap{width:100%}
-.hero{max-width:600px}
-.kick{display:inline-flex;align-items:center;gap:10px;font-size:14px;color:var(--soft);margin-bottom:22px}
-.kick i{width:10px;height:10px;border-radius:50%;background:var(--orange);box-shadow:0 0 18px var(--orange);animation:pulse 2s infinite}
-@keyframes pulse{50%{transform:scale(1.6);opacity:.5}}
-.hero h1{font-size:clamp(46px,8vw,96px);font-weight:800}
-.hero h1 .l2{display:block;font-size:.52em;font-weight:600;color:var(--soft);margin-top:14px;line-height:1.15}
-.hero p{font-size:18px;color:var(--soft);max-width:520px;margin:24px 0 32px}
-.cta{display:flex;flex-wrap:wrap;gap:14px}
-.scrollhint{margin-top:56px;font-size:13px;color:var(--soft);display:flex;align-items:center;gap:12px}
-.scrollhint span{width:22px;height:36px;border:2px solid var(--soft);border-radius:12px;position:relative}
-.scrollhint span::after{content:"";position:absolute;left:50%;top:6px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:var(--orange);animation:wheel 1.8s infinite}
-@keyframes wheel{to{transform:translateY(12px);opacity:0}}
-@media(max-width:820px){#hero{align-items:flex-end}.hero{padding-top:44vh}.hero p{font-size:16px}}
+#hero{position:relative;min-height:min(100vh,860px);background:linear-gradient(180deg,#8fd6e8 0%,#c8eef6 38%,#fdf1d4 78%,#fde6b4 100%);overflow:hidden;display:flex;align-items:center;padding:96px 0 0}
+.hgrid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.2fr);gap:20px;align-items:end;width:100%;position:relative;z-index:2}
+.htext{padding:10px 0 96px}
+.greet{display:flex;align-items:center;gap:12px;max-width:520px;padding:10px 10px 10px 12px;margin-bottom:24px;border-radius:999px;background:var(--navy);color:#fff;box-shadow:0 10px 30px rgba(11,60,93,.25);animation:pop .8s cubic-bezier(.3,1.6,.5,1) both}
+.greet[hidden]{display:none}
+.greet svg{flex:none;width:40px;height:40px}
+.greet strong{font:600 15px Poppins,sans-serif}.greet strong span{color:var(--orange)}
+.greet small{display:block;font-size:13px;color:#bfe3ee}
+.greet button{flex:none;margin-left:auto;width:40px;height:40px;border-radius:50%;border:0;background:rgba(255,255,255,.1);color:#fff;font-size:20px;cursor:pointer}
+@keyframes pop{from{opacity:0;transform:scale(.7) translateY(-10px)}}
+.kick{display:inline-block;font:600 14px Inter,sans-serif;color:var(--dteal);background:#fff;padding:6px 14px;border-radius:999px;margin-bottom:18px}
+.htext h1{font-size:clamp(44px,6.2vw,80px);font-weight:800;color:var(--navy)}
+.htext h1 i{font-style:normal;color:var(--orange)}
+.htext h1 span{display:block;font-size:.42em;font-weight:600;color:var(--dteal);margin-top:14px;line-height:1.15}
+.htext p{font-size:18px;color:var(--soft);max-width:480px;margin:22px 0 30px}
+.cta{display:flex;flex-wrap:wrap;gap:16px}
+.facts{display:flex;flex-wrap:wrap;gap:22px;margin-top:34px}
+.facts div{font-size:14px;color:var(--soft)}.facts b{display:block;font:700 22px Poppins,sans-serif;color:var(--navy)}
+.art{position:relative;align-self:end;margin-bottom:-2px}
+.art svg{display:block;width:100%;height:auto;overflow:visible}
+.ground{position:absolute;left:0;right:0;bottom:0;height:56px;background:var(--navy);z-index:1}
+.unused::before{content:"";position:absolute;left:0;right:0;top:24px;height:6px;background:repeating-linear-gradient(90deg,#F2B134 0 60px,transparent 60px 120px);animation:road 3s linear infinite}
+.lane{animation:lane 1.6s linear infinite}@keyframes lane{to{stroke-dashoffset:-80}}
+.cloud{animation:drift 40s linear infinite}.cloud.c2{animation-duration:60s;animation-delay:-20s}
+@keyframes drift{from{transform:translateX(-200px)}to{transform:translateX(1300px)}}
+.sunray{transform-origin:560px 210px;animation:spin 60s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.bub{animation:rise 4s ease-in infinite;transform-box:fill-box;transform-origin:center}
+@keyframes rise{0%{transform:translateY(0) scale(.4);opacity:0}15%{opacity:1}100%{transform:translateY(-220px) scale(1.1);opacity:0}}
+.spray{stroke-dasharray:6 14;animation:flow .6s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-40}}
+.bob{animation:bob 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes bob{50%{transform:translateY(-10px) rotate(-4deg)}}
+.shine{animation:shine 3.5s ease-in-out infinite}
+@keyframes shine{0%,30%{transform:translateX(-200px)}70%,100%{transform:translateX(560px)}}
+@media(max-width:860px){#hero{padding-top:84px;align-items:flex-start}.hgrid{grid-template-columns:minmax(0,1fr)}.htext{padding:0 0 10px;order:2}.art{order:1;margin:-10px -20px 0}.htext p{font-size:16px}.ground{display:none}}
 </style>
 <section id="hero">
- <div class="wrap">
-  <div class="hero">
-   <style>
-.greet{display:flex;align-items:center;gap:14px;max-width:560px;padding:14px 16px 14px 18px;margin-bottom:26px;border-radius:18px;background:linear-gradient(120deg,rgba(242,177,52,.22),rgba(28,167,196,.18));border:1px solid rgba(242,177,52,.55);box-shadow:0 10px 40px rgba(242,177,52,.18);animation:gIn 1s cubic-bezier(.2,.7,.2,1) both}
-.greet[hidden]{display:none}
-.greet .gi{flex:none;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--orange);box-shadow:0 0 22px rgba(242,177,52,.6)}
-.greet strong{display:block;font:700 17px Poppins,sans-serif;color:#fff}
-.greet span{font-size:14px;color:var(--soft)}
-.greet button{flex:none;margin-left:auto;width:44px;height:44px;border-radius:50%;border:0;background:transparent;color:var(--soft);font-size:22px;cursor:pointer}
-.greet button:hover{color:#fff;background:rgba(255,255,255,.08)}
-@keyframes gIn{from{opacity:0;transform:translateY(-16px) scale(.96)}}
-</style>
-<div class="greet" id="greet" role="status" hidden>
- <div class="gi" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1b1404" stroke-width="2.2" stroke-linecap="round"><path d="M12 2v4M12 18v4M2 12h4M18 12h4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8"/></svg></div>
- <div><strong id="gT"></strong><span id="gS"></span></div>
- <button type="button" id="gX" aria-label="Close greeting">×</button>
-</div>
-<script>
-{
-/* Season's greetings: shows 15 Dec 2026 – 15 Jan 2027, then hides itself. Edit dates or text here. */
-const now=new Date(),d=now.getFullYear()*10000+(now.getMonth()+1)*100+now.getDate();
-const FROM=20261215,NEWYEAR=20270101,UNTIL=20270115;
-let closed=false;try{closed=sessionStorage.getItem('df-greet')==='x'}catch(e){}
-if(d>=FROM&&d<=UNTIL){
- window.DF_SEASON=true;
- const ny=d>=NEWYEAR,g=document.getElementById('greet'),T=document.getElementById('gT'),S=document.getElementById('gS');
- const txt=ny?{t:['Happy New Year 2027!','Heri ya Mwaka Mpya 2027!'],s:['Start the year with a clean car. Book your first wash of 2027.','Anza mwaka na gari safi. Agiza usafi wako wa kwanza wa 2027.']}
-            :{t:["Season's greetings from dot.fleet!",'Heri ya sikukuu za mwisho wa mwaka!'],s:['Thank you for being with us in 2026. Wishing you a bright, happy 2027.','Asante kwa kuwa nasi mwaka 2026. Tunakutakia heri na fanaka mwaka 2027.']};
- T.textContent=txt.t[0];T.dataset.sw=txt.t[1];S.textContent=txt.s[0];S.dataset.sw=txt.s[1];
- if(!closed)g.hidden=false;
- document.getElementById('gX').addEventListener('click',()=>{g.hidden=true;try{sessionStorage.setItem('df-greet','x')}catch(e){}});
-}
-}
-</script>
-   <div class="kick rv"><i></i><span data-sw="Huduma ya kuosha magari popote ulipo – Dodoma">Mobile car &amp; fleet care in Dodoma</span></div>
-   <h1 class="rv">Tunakuja ulipo<span class="dot">.</span><span class="l2" data-sw="Usafi wa gari unaokufuata ulipo.">Car care that comes to you.</span></h1>
+ <div class="wrap hgrid">
+  <div class="htext">
+   <div class="greet" id="greet" role="status" hidden>
+    <svg viewBox="0 0 100 100" aria-hidden="true"><use href="#dotguy"/></svg>
+    <div><strong id="gT"></strong><small id="gS"></small></div>
+    <button type="button" id="gX" aria-label="Close greeting">×</button>
+   </div>
+   <span class="kick rv" data-sw="Tunapatikana Dodoma pekee">Mobile car &amp; fleet care · Dodoma only</span>
+   <h1 class="rv">Tunakuja ulipo<i>.</i><span data-sw="Usafi wa gari unaokufuata ulipo.">Car care that comes to you.</span></h1>
    <p class="rv" data-sw="Tunafika nyumbani au kazini kwako na vifaa kamili vya kuosha. Wewe endelea na shughuli zako – gari lako linang'aa.">We arrive at your home or workplace with the full washing kit. You carry on with your day while your car gets its shine back.</p>
    <div class="cta rv">
-    <a class="btn o" href="#book" data-sw="Weka oda yako WhatsApp">Book on WhatsApp</a>
-    <a class="btn g" href="#services" data-sw="Angalia bei">See prices</a>
+    <a class="btn o" href="#book" data-sw="Agiza kwa WhatsApp">Book on WhatsApp</a>
+    <a class="btn l" href="#services" data-sw="Angalia bei">See prices</a>
    </div>
-   <div class="scrollhint rv"><span></span><em data-sw="Sogeza chini kuzunguka gari">Scroll to move around the car</em></div>
+   <div class="facts rv">
+    <div><b>TZS 10,000</b><span data-sw="Kuanzia (pikipiki)">From (motorcycle)</span></div>
+    <div><b>TZS 16,000</b><span data-sw="Gari, uoshaji wa kawaida">Car, normal wash</span></div>
+   </div>
+  </div>
+  <div class="art">
+   <svg viewBox="0 0 760 560" role="img" aria-label="Illustration: the smiling orange dot washes a black luxury SUV at sunrise under baobab trees">
+    <g class="sunray" opacity=".35" stroke="#F2B134" stroke-width="6" stroke-linecap="round">
+     <path d="M930,60 V20 M930,360 V400 M780,210 H740 M1080,210 H1120 M824,104 L796,76 M1036,316 L1064,344 M824,316 L796,344 M1036,104 L1064,76" transform="translate(-370,0)"/>
+    </g>
+    <circle cx="560" cy="210" r="110" fill="#F2B134" opacity=".25"/>
+    <circle cx="560" cy="210" r="84" fill="#F2B134"/>
+    <circle cx="530" cy="180" r="24" fill="#fff" opacity=".35"/>
+    <g class="cloud" fill="#fff"><ellipse cx="60" cy="90" rx="60" ry="22"/><ellipse cx="95" cy="75" rx="40" ry="26"/></g>
+    <g class="cloud c2" fill="#fff" opacity=".85"><ellipse cx="0" cy="150" rx="46" ry="16"/><ellipse cx="25" cy="140" rx="30" ry="20"/></g>
+    <path d="M-1400,400 Q-700,330 -40,380 Q120,300 280,350 T600,330 T820,350 L1400,360 V560 H-1400Z" fill="#a9dbe6"/>
+    <path d="M-1400,440 Q-700,380 -40,420 Q160,360 360,410 T820,400 L1400,410 V560 H-1400Z" fill="#6cc0d2"/>
+    <g fill="#0B7A89">
+     <path d="M94,412 C92,380 90,350 96,330 L104,330 C110,350 108,380 106,412Z"/>
+     <path d="M100,334 C80,320 70,300 62,296 M100,334 C120,318 132,300 142,298 M100,330 C98,312 100,300 104,292" stroke="#0B7A89" stroke-width="6" fill="none" stroke-linecap="round"/>
+     <ellipse cx="62" cy="292" rx="22" ry="11"/><ellipse cx="142" cy="294" rx="24" ry="11"/><ellipse cx="104" cy="286" rx="20" ry="10"/>
+     <path d="M676,400 C675,378 674,360 678,346 L684,346 C688,360 687,378 686,400Z"/>
+     <path d="M681,350 C668,340 660,328 654,326 M681,350 C694,340 702,328 710,326" stroke="#0B7A89" stroke-width="5" fill="none" stroke-linecap="round"/>
+     <ellipse cx="654" cy="322" rx="16" ry="8"/><ellipse cx="710" cy="322" rx="17" ry="8"/>
+    </g>
+    <rect x="-1400" y="470" width="2800" height="90" fill="#0B3C5D"/><path class="lane" d="M-1400,512 H1400" stroke="#F2B134" stroke-width="5" stroke-dasharray="40 40"/>
+    <g class="carwrap">
+     <use href="#car" x="230" y="300" width="480" height="200"/>
+     <g clip-path="url(#heroClip)"><g transform="skewX(-18)"><rect class="shine" x="0" y="300" width="90" height="200" fill="url(#shine)"/></g></g>
+    </g>
+    <clipPath id="heroClip"><path transform="translate(230,300)" d="M14,152 L14,104 Q14,92 26,90 L70,86 L104,46 Q110,40 122,40 L372,40 Q384,40 390,48 L414,86 L452,94 Q470,98 470,116 L470,150 Q470,160 460,160 L24,160 Q14,160 14,152 Z"/></clipPath>
+    <g fill="none" stroke="#7fd3e6" stroke-width="5" stroke-linecap="round">
+     <path class="spray" d="M168,392 Q260,300 380,360"/>
+     <path class="spray" d="M168,392 Q280,330 430,400" style="animation-delay:-.2s"/>
+     <path class="spray" d="M168,392 Q240,360 330,420" style="animation-delay:-.4s"/>
+    </g>
+    <path d="M150,400 Q120,440 140,470" stroke="#0B3C5D" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <rect x="152" y="380" width="26" height="14" rx="5" fill="#0B3C5D" transform="rotate(-30 165 387)"/>
+    <g class="bob"><use href="#dotguy" x="60" y="360" width="110" height="110"/></g>
+    <g fill="#fff" fill-opacity=".55" stroke="#fff" stroke-width="2">
+     <circle class="bub" cx="330" cy="440" r="10"/><circle class="bub" cx="410" cy="430" r="7" style="animation-delay:-1s"/><circle class="bub" cx="480" cy="445" r="12" style="animation-delay:-2s"/><circle class="bub" cx="560" cy="435" r="8" style="animation-delay:-3s"/><circle class="bub" cx="620" cy="450" r="10" style="animation-delay:-1.5s"/><circle class="bub" cx="380" cy="455" r="6" style="animation-delay:-2.6s"/><circle class="bub" cx="520" cy="420" r="5" style="animation-delay:-.6s"/>
+    </g>
+   </svg>
   </div>
  </div>
 </section>
 
 <style>
-.head{max-width:620px;margin-bottom:40px}
-.head h2{font-size:clamp(34px,5vw,52px);font-weight:700}
-.head p{color:var(--soft);font-size:17px;margin:16px 0 0}
-#services .wrap{width:100%}
-#services .head{margin-left:auto;text-align:right}
-.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-left:auto;max-width:980px}
-.card{position:relative;padding:30px 26px;overflow:hidden;transform-style:preserve-3d;transition:transform .2s ease-out,border-color .3s}
-.card::before{content:"";position:absolute;inset:0;background:radial-gradient(400px circle at var(--mx,50%) var(--my,0%),rgba(28,167,196,.25),transparent 45%);opacity:0;transition:opacity .3s;pointer-events:none}
-.card:hover{border-color:rgba(28,167,196,.7)}.card:hover::before{opacity:1}
-.card .ic{width:54px;height:54px;border-radius:16px;display:grid;place-items:center;background:rgba(28,167,196,.16);margin-bottom:22px;transform:translateZ(40px)}
-.card h3{font-size:22px;font-weight:600;transform:translateZ(30px)}
-.card p{color:var(--soft);font-size:15px;margin:10px 0 22px;transform:translateZ(20px)}
-.price{font:700 30px Poppins,sans-serif;color:#fff;transform:translateZ(36px)}
-.price small{display:block;font:500 13px Inter,sans-serif;color:var(--soft);margin-top:4px}
-.price+.price{margin-top:14px}
-.card.hi{border-color:rgba(242,177,52,.55)}.card.hi .ic{background:rgba(242,177,52,.16)}
-@media(max-width:900px){.cards{grid-template-columns:minmax(0,1fr)}#services .head{text-align:left;margin-left:0}}
+.marq{background:var(--orange);color:var(--navy);overflow:hidden;white-space:nowrap;padding:16px 0;font:700 20px Poppins,sans-serif}
+.marq div{display:inline-flex;gap:40px;animation:marq 30s linear infinite;padding-right:40px}
+.marq span::after{content:"●";margin-left:40px;color:#fff}
+@keyframes marq{to{transform:translateX(-50%)}}
 </style>
-<section id="services">
+<div class="marq" aria-hidden="true"><div id="mq"></div></div>
+
+<style>
+section.s{padding:100px 0}
+.head{max-width:640px;margin-bottom:46px}
+.head h2{font-size:clamp(34px,5vw,52px);font-weight:800}
+.head p{color:var(--soft);font-size:17px;margin:16px 0 0}
+.head h2 i{font-style:normal;color:var(--orange)}
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.card{position:relative;background:#fff;border:2px solid var(--navy);border-radius:28px;padding:28px 26px 30px;box-shadow:8px 8px 0 var(--navy);transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translate(-4px,-4px);box-shadow:12px 12px 0 var(--navy)}
+.card.hi{background:var(--navy);color:#fff;box-shadow:8px 8px 0 var(--orange)}.card.hi:hover{box-shadow:12px 12px 0 var(--orange)}
+.card .pic{height:130px;border-radius:20px;background:var(--sky);margin-bottom:22px;display:grid;place-items:center;overflow:hidden}
+.card.hi .pic{background:#0f4b72}
+.card .pic svg{width:86%;height:auto}
+.card h3{font-size:24px;font-weight:700}
+.card p{color:var(--soft);font-size:15px;margin:8px 0 20px}.card.hi p{color:#bfe3ee}
+.pr{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:10px 0;border-top:2px dashed #cfe2ea}
+.card.hi .pr{border-color:#2b6488}
+.pr span{font-size:14px;color:var(--soft)}.card.hi .pr span{color:#bfe3ee}
+.pr b{font:700 22px Poppins,sans-serif}.card.hi .pr b{color:var(--orange)}
+@media(max-width:900px){.svc{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="s" id="services">
  <div class="wrap">
   <div class="head rv">
-   <h2 data-sw="Chagua huduma ya kuosha uitakayo">Choose your wash</h2>
-   <p data-sw="Bei zilizo wazi, bila kushtukiza. Tunathibitisha bei ya mwisho kwenye WhatsApp kabla hatujaanza.">Clear prices, no surprises. We confirm the final price on WhatsApp before we start.</p>
+   <h2 data-sw="Chagua huduma yako">Choose your wash</h2>
+   <p data-sw="Bei zilizo wazi, bila mshangao. Tunathibitisha bei ya mwisho kwenye WhatsApp kabla hatujaanza.">Clear prices, no surprises. We confirm the final price on WhatsApp before we start.</p>
   </div>
-  <div class="cards">
-   <article class="card glass tilt rv">
-    <div class="ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1CA7C4" stroke-width="2" stroke-linecap="round"><path d="M12 3c3 4 5 6.5 5 9a5 5 0 0 1-10 0c0-2.5 2-5 5-9z"/></svg></div>
+  <div class="svc">
+   <article class="card rv">
+    <div class="pic"><svg viewBox="0 0 480 220" aria-hidden="true"><use href="#car" x="0" y="10" width="480" height="200"/><g fill="#7fd3e6"><path d="M120,30 q10,16 0,24 q-10,-8 0,-24z"/><path d="M240,14 q12,18 0,28 q-12,-10 0,-28z"/><path d="M360,34 q10,16 0,24 q-10,-8 0,-24z"/></g></svg></div>
     <h3 data-sw="Uoshaji wa kawaida">Normal wash</h3>
     <p data-sw="Nje na ndani: mwili, vioo, magurudumu, mazulia na dashibodi.">Outside and in: body, glass, wheels, mats and dashboard.</p>
-    <div class="price">TZS 16,000<small data-sw="Gari (saloon, SUV)">Car (saloon, SUV)</small></div>
-    <div class="price">TZS 10,000<small data-sw="Pikipiki">Motorcycle</small></div>
+    <div class="pr"><span data-sw="Gari (saloon, SUV)">Car (saloon, SUV)</span><b>TZS 16,000</b></div>
+    <div class="pr"><span data-sw="Pikipiki">Motorcycle</span><b>TZS 10,000</b></div>
    </article>
-   <article class="card glass tilt hi rv">
-    <div class="ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#F2B134" stroke-width="2" stroke-linecap="round"><path d="M12 2l2.4 6.6L21 11l-6.6 2.4L12 20l-2.4-6.6L3 11l6.6-2.4z"/></svg></div>
+   <article class="card hi rv">
+    <div class="pic"><svg viewBox="0 0 480 220" aria-hidden="true"><use href="#car" x="0" y="10" width="480" height="200"/><g fill="#F2B134"><path d="M90,40 l6,16 16,6 -16,6 -6,16 -6,-16 -16,-6 16,-6z"/><path d="M400,24 l5,13 13,5 -13,5 -5,13 -5,-13 -13,-5 13,-5z"/><path d="M300,70 l4,10 10,4 -10,4 -4,10 -4,-10 -10,-4 10,-4z"/></g></svg></div>
     <h3 data-sw="Usafi wa kina (detailing)">Detailing</h3>
-    <p data-sw="Usafi wa kina ndani na nje ili gari lirudi liking'aa kama jipya.">A deep clean inside and out to bring the finish back to its best.</p>
-    <div class="price">TZS 130,000<small data-sw="Gari">Car</small></div>
+    <p data-sw="Usafi wa kina ndani na nje ili gari lirudi kung'aa kama jipya.">A deep clean inside and out to bring the finish back to its best.</p>
+    <div class="pr"><span data-sw="Gari">Car</span><b>TZS 130,000</b></div>
    </article>
-   <article class="card glass tilt rv">
-    <div class="ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1CA7C4" stroke-width="2" stroke-linecap="round"><rect x="3" y="7" width="18" height="10" rx="3"/><circle cx="7.5" cy="17" r="2"/><circle cx="16.5" cy="17" r="2"/><path d="M7 7l2-3h6l2 3"/></svg></div>
-    <h3 data-sw="Huduma ya uoshaji wa magari ya taasisi">Fleet contract</h3>
+   <article class="card rv">
+    <div class="pic"><svg viewBox="0 0 480 220" aria-hidden="true"><use href="#car" x="-30" y="70" width="260" height="110"/><use href="#car" x="120" y="40" width="260" height="110"/><use href="#car" x="250" y="90" width="260" height="110"/></svg></div>
+    <h3 data-sw="Mkataba wa magari ya taasisi">Fleet contract</h3>
     <p data-sw="Ratiba ya kuosha magari yote ya wizara au kampuni yako, kwa ankara moja.">Scheduled washes for every vehicle in your ministry or company, on one invoice.</p>
-    <div class="price"><span data-sw="Kwa nukuu">On quote</span><small data-sw="Kulingana na idadi ya magari na mara ngapi">Based on fleet size and frequency</small></div>
+    <div class="pr"><span data-sw="Kulingana na idadi ya magari">Based on fleet size</span><b data-sw="Kwa nukuu">On quote</b></div>
    </article>
   </div>
  </div>
 </section>
 
 <style>
-#how .wrap{width:100%}
-.steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;max-width:640px}
-.st{padding:24px;display:flex;gap:16px;align-items:flex-start}
-.st b{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--orange);color:#1b1404;font:700 18px Poppins,sans-serif;box-shadow:0 0 24px rgba(242,177,52,.45)}
-.st h3{font-size:19px;font-weight:600}
-.st p{margin:6px 0 0;color:var(--soft);font-size:15px}
-@media(max-width:700px){.steps{grid-template-columns:minmax(0,1fr)}}
+#compare{background:var(--sky)}
+.cmp{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:40px;align-items:center}
+.slide{position:relative;border-radius:30px;background:linear-gradient(180deg,#bfe8f2,#fdf1d4);border:2px solid var(--navy);box-shadow:8px 8px 0 var(--navy);overflow:hidden;touch-action:pan-y}
+.slide svg{display:block;width:100%;height:auto}
+.slide .dirty{position:absolute;inset:0;clip-path:inset(0 0 0 var(--x,50%))}
+.slide .bar{position:absolute;top:0;bottom:0;left:var(--x,50%);width:4px;margin-left:-2px;background:var(--orange);pointer-events:none}
+.slide .knob{position:absolute;top:50%;left:var(--x,50%);width:56px;height:56px;margin:-28px 0 0 -28px;pointer-events:none}
+.slide .tag{position:absolute;top:16px;padding:4px 12px;border-radius:999px;font:600 13px Inter,sans-serif;background:#fff}
+.slide .tag.a{left:16px}.slide .tag.b{right:16px;background:#8b6b43;color:#fff}
+.slide input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+@media(max-width:900px){.cmp{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section id="how">
+<section class="s" id="compare">
+ <div class="wrap cmp">
+  <div class="head rv">
+   <h2 data-sw="Kutoka vumbi la Dodoma hadi kung'aa">From Dodoma dust to <i>shine</i>.</h2>
+   <p data-sw="Buruta kitelezi uone tofauti. Vumbi la kiangazi halina nafasi kwetu.">Drag the slider to see the difference. Dry-season dust doesn't stand a chance.</p>
+  </div>
+  <div class="slide rv" id="slide">
+   <svg viewBox="0 0 600 300" aria-hidden="true"><rect y="250" width="600" height="50" fill="#0B3C5D"/><use href="#car" x="60" y="60" width="480" height="200"/><g fill="#F2B134"><path d="M150,90 l5,13 13,5 -13,5 -5,13 -5,-13 -13,-5 13,-5z"/><path d="M470,110 l4,10 10,4 -10,4 -4,10 -4,-10 -10,-4 10,-4z"/></g></svg>
+   <div class="dirty"><svg viewBox="0 0 600 300" aria-hidden="true"><rect width="600" height="300" fill="#eadbc0"/><rect y="250" width="600" height="50" fill="#5b4a33"/><use href="#car" x="60" y="60" width="480" height="200"/><use href="#mud" x="60" y="60" width="480" height="200"/><g fill="#c2a578" opacity=".6"><circle cx="90" cy="240" r="30"/><circle cx="520" cy="230" r="40"/><circle cx="300" cy="260" r="26"/></g></svg></div>
+   <span class="tag a" data-sw="Safi">Clean</span><span class="tag b" data-sw="Kabla">Before</span>
+   <div class="bar"></div>
+   <svg class="knob" viewBox="0 0 100 100" aria-hidden="true"><use href="#dotguy"/></svg>
+   <input type="range" id="cmpR" min="0" max="100" value="50" aria-label="Compare dusty and clean car">
+  </div>
+ </div>
+</section>
+
+<style>
+#how{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+#how .head p{color:#bfe3ee}
+.road{position:relative;margin:10px 0 20px}
+.road svg{display:block;width:100%;height:auto;overflow:visible}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
+.st{background:#0f4b72;border-radius:24px;padding:24px;border:2px solid #2b6488;transition:border-color .4s,transform .4s}
+.st.on{border-color:var(--orange);transform:translateY(-6px)}
+.st b{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--orange);color:var(--navy);font:800 20px Poppins,sans-serif;margin-bottom:14px}
+.st h3{font-size:20px;font-weight:700}.st p{color:#bfe3ee;font-size:15px;margin:6px 0 0}
+@media(max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="s" id="how">
  <div class="wrap">
   <div class="head rv">
-   <h2 data-sw="Hatua ni nne pekee. Hakuna foleni.">Four steps. No queues.</h2>
-   <p data-sw="Ramani inayooonyesha safari yetu: tunatoka kwetu, tunafika kwako, tunaosha, tunaendelea.">The map shows our route: we leave base, reach you, wash, and move on to the next stop.</p>
+   <h2 data-sw="Hatua nne. Hakuna foleni.">Four steps. No queues.</h2>
+   <p data-sw="Sogeza chini – nukta yetu itaendesha njia yote hadi kwako.">Scroll down and our dot drives the whole route to you.</p>
+  </div>
+  <div class="road" id="road">
+   <svg viewBox="0 0 1200 220" aria-hidden="true">
+    <path id="rpath0" d="M20,170 C180,170 200,50 360,60 S560,190 720,160 S960,40 1180,70" fill="none" stroke="#2b6488" stroke-width="40" stroke-linecap="round"/>
+    <path d="M20,170 C180,170 200,50 360,60 S560,190 720,160 S960,40 1180,70" fill="none" stroke="#5e88a3" stroke-width="3" stroke-dasharray="16 16"/>
+    <path id="rpath" d="M20,170 C180,170 200,50 360,60 S560,190 720,160 S960,40 1180,70" fill="none" stroke="#F2B134" stroke-width="8" stroke-linecap="round"/>
+    <g id="pins" fill="#1CA7C4"></g>
+    <g id="rdot"><circle r="26" fill="#F2B134" opacity=".3"/><use href="#dotguy" x="-24" y="-24" width="48" height="48"/></g>
+   </svg>
   </div>
   <div class="steps">
-   <div class="st glass rv"><b>1</b><div><h3 data-sw="Weka oda">Book</h3><p data-sw="Chagua huduma, mahali na muda, kisha tuma kwa WhatsApp.">Pick the service, place and time, then send it on WhatsApp.</p></div></div>
-   <div class="st glass rv"><b>2</b><div><h3 data-sw="Tunakuja kwako">We drive to you</h3><p data-sw="Timu yetu inafika na vifaa vyote vya kuosha.">Our team arrives with all the washing equipment.</p></div></div>
-   <div class="st glass rv"><b>3</b><div><h3 data-sw="Tunaosha papo hapo">We wash on site</h3><p data-sw="Unaendelea na kazi zako wakati sisi tunaosha.">You keep working while we clean.</p></div></div>
-   <div class="st glass rv"><b>4</b><div><h3 data-sw="Lipa uendelee na safari">Pay and drive</h3><p data-sw="Kagua gari lako, lipa, na uendelee na safari.">Check your car, pay, and you're on your way.</p></div></div>
+   <div class="st rv"><b>1</b><h3 data-sw="Agiza">Book</h3><p data-sw="Chagua huduma, mahali na muda, kisha tuma kwa WhatsApp.">Pick the service, place and time, then send it on WhatsApp.</p></div>
+   <div class="st rv"><b>2</b><h3 data-sw="Tunakuja kwako">We drive to you</h3><p data-sw="Timu yetu inafika na vifaa vyote vya kuosha.">Our team arrives with all the washing equipment.</p></div>
+   <div class="st rv"><b>3</b><h3 data-sw="Tunaosha papo hapo">We wash on site</h3><p data-sw="Unaendelea na kazi zako wakati sisi tunaosha.">You keep working while we clean.</p></div>
+   <div class="st rv"><b>4</b><h3 data-sw="Lipa uendelee na safari">Pay and drive</h3><p data-sw="Kagua gari lako, lipa, na uendelee na safari.">Check your car, pay, and you're on your way.</p></div>
   </div>
  </div>
 </section>
 
 <style>
-#fleet .wrap{width:100%;display:flex;justify-content:flex-end}
-.fl{max-width:560px;padding:38px 34px}
-.fl h2{font-size:clamp(32px,4.6vw,48px);font-weight:700}
-.fl>p{color:var(--soft);margin:16px 0 24px}
-.fl ul{list-style:none;padding:0;margin:0 0 30px;display:grid;gap:14px}
-.fl li{display:flex;gap:14px;align-items:flex-start}
-.fl li::before{content:"";flex:none;width:12px;height:12px;margin-top:7px;border-radius:50%;background:var(--teal);box-shadow:0 0 14px var(--teal)}
+#fleet{background:#fff}
+.fl{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:50px;align-items:center}
+.lot{position:relative;border-radius:30px;background:var(--sky);padding:30px 20px 20px;overflow:hidden;border:2px solid var(--navy);box-shadow:8px 8px 0 var(--teal)}
+.lot svg{display:block;width:100%;height:auto}
+.foam{animation:foam 6s ease-in-out infinite}
+@keyframes foam{0%{transform:translateX(-700px)}60%,100%{transform:translateX(700px)}}
+.fl ul{list-style:none;padding:0;margin:20px 0 32px;display:grid;gap:14px}
+.fl li{display:flex;gap:14px;align-items:flex-start;font-size:16px}
+.fl li::before{content:"";flex:none;width:22px;height:22px;margin-top:1px;border-radius:50%;background:var(--orange) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12l4 4 8-8' stroke='%230B3C5D' stroke-width='3' fill='none' stroke-linecap='round'/%3E%3C/svg%3E") center/14px no-repeat}
+@media(max-width:900px){.fl{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section id="fleet">
- <div class="wrap">
-  <div class="fl glass rv">
-   <h2 data-sw="Magari safi kwa wizara na makampuni">Clean fleets for ministries and companies</h2>
-   <p data-sw="Magari ya taasisi yanawakilisha taasisi. Tunayaosha yakiwa kwenye maegesho yenu.">Your vehicles represent your institution. We wash them where they park.</p>
+<section class="s" id="fleet">
+ <div class="wrap fl">
+  <div class="lot rv">
+   <svg viewBox="0 0 640 300" aria-hidden="true">
+    <rect x="0" y="230" width="640" height="70" fill="#0B3C5D"/>
+    <g stroke="#fff" stroke-width="4" opacity=".6"><path d="M10,240 V300 M220,240 V300 M430,240 V300 M630,240 V300"/></g>
+    <use href="#car" x="10" y="150" width="210" height="88"/><use href="#car" x="220" y="150" width="210" height="88"/><use href="#car" x="430" y="150" width="210" height="88"/>
+    <use href="#car" x="60" y="40" width="210" height="88" opacity=".9"/><use href="#car" x="370" y="40" width="210" height="88" opacity=".9"/>
+    <rect x="0" y="128" width="640" height="10" fill="#0B3C5D" opacity=".15"/>
+    <g class="foam" fill="#fff" fill-opacity=".85"><circle cx="40" cy="200" r="36"/><circle cx="90" cy="170" r="44"/><circle cx="60" cy="120" r="34"/><circle cx="110" cy="80" r="30"/><circle cx="70" cy="50" r="24"/><circle cx="130" cy="210" r="26"/></g>
+    <use href="#dotguy" x="566" y="150" width="64" height="64" class="bob"/>
+   </svg>
+  </div>
+  <div class="rv">
+   <h2 style="font-size:clamp(32px,4.6vw,48px);font-weight:800" data-sw="Magari safi kwa wizara na makampuni">Clean fleets for ministries and companies</h2>
    <ul>
     <li data-sw="Mkataba mmoja, ratiba ya kuosha magari yote">One contract with a set washing schedule for every vehicle</li>
+    <li data-sw="Tunaosha magari yakiwa kwenye maegesho yenu">We wash your vehicles where they park</li>
     <li data-sw="Madereva hawapotezi muda kwenye foleni ya car wash">Drivers don't lose hours queueing at a car wash</li>
-    <li data-sw="Ankara ya kila mwezi kutoka KWETU">A monthly invoice from US </li>
-    <li data-sw="Bei kulingana na idadi ya magari na mara ngapi yanaoshwa">Pricing based on fleet size and how often you need us</li>
+    <li data-sw="Ankara ya kila mwezi kutoka DOT.FLEET TZ">A monthly invoice from DOT.FLEET TZ</li>
    </ul>
-   <a class="btn o" id="fq" href="#" data-sw="Omba bei nukuzi ya magari">Request a fleet quote</a>
+   <a class="btn n" id="fq" href="#" data-sw="Omba nukuu ya magari">Request a fleet quote</a>
   </div>
  </div>
 </section>
 
 <style>
-#book{flex-direction:column;justify-content:center}
-#book .wrap{width:100%}
-.bk{max-width:640px;padding:34px 30px}
-.bk h2{font-size:clamp(32px,4.6vw,46px);font-weight:700}
-.bk>p{color:var(--soft);margin:12px 0 24px}
-.row{display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:center;gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}
-.row .pr{color:var(--soft);font-size:14px;white-space:nowrap}
-.stp{display:flex;align-items:center;gap:6px}
-.stp button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:rgba(28,167,196,.14);color:#fff;font:600 20px Inter,sans-serif;cursor:pointer;transition:background .2s}
-.stp button:hover{background:rgba(28,167,196,.35)}
-.stp input{width:48px;height:44px;text-align:center;background:transparent;border:0;color:#fff;font:600 18px Poppins,sans-serif;-moz-appearance:textfield}
+#book{background:linear-gradient(180deg,var(--sky),#fdf1d4)}
+.bk{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:40px;align-items:start}
+.form{background:#fff;border:2px solid var(--navy);border-radius:30px;box-shadow:8px 8px 0 var(--navy);padding:30px 28px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:center;gap:14px;padding:14px 0;border-bottom:2px dashed #cfe2ea}
+.row .p{color:var(--soft);font-size:14px;white-space:nowrap}
+.stp{display:flex;align-items:center;gap:4px}
+.stp button{width:44px;height:44px;border-radius:50%;border:2px solid var(--navy);background:#fff;color:var(--navy);font:700 20px Inter,sans-serif;cursor:pointer}
+.stp button:hover{background:var(--orange)}
+.stp input{width:46px;height:44px;text-align:center;border:0;background:transparent;font:700 18px Poppins,sans-serif;color:var(--navy);-moz-appearance:textfield}
 .stp input::-webkit-inner-spin-button{display:none}
 .f{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:22px 0}
-.f label{display:grid;gap:6px;font-size:13px;color:var(--soft)}
+.f label{display:grid;gap:6px;font-size:13px;font-weight:600;color:var(--soft)}
 .f label.w{grid-column:1/-1}
-.f input{height:48px;border-radius:12px;border:1px solid var(--line);background:rgba(4,26,43,.6);color:#fff;padding:0 14px;font:16px Inter,sans-serif}
+.f input{height:50px;border-radius:14px;border:2px solid #cfe2ea;padding:0 14px;font:16px Inter,sans-serif;color:var(--navy);background:#fff}
+.f input:focus{border-color:var(--teal)}
 .tot{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:10px;margin-bottom:20px}
-.tot span{color:var(--soft)}.tot strong{font:700 34px Poppins,sans-serif;color:var(--orange)}
+.tot span{color:var(--soft);font-weight:600}.tot strong{font:800 36px Poppins,sans-serif;color:var(--navy)}
 #send[aria-disabled=true]{opacity:.45;pointer-events:none}
 .note{font-size:13px;color:var(--soft);margin:14px 0 0}
-@media(max-width:560px){.row{grid-template-columns:minmax(0,1fr) auto}.row .pr{grid-column:1;grid-row:2}.row .stp{grid-row:1/3;grid-column:2}.f{grid-template-columns:minmax(0,1fr)}}
+.bkart{text-align:center}
+.bkart svg{width:min(320px,80%);height:auto}
+@media(max-width:900px){.bk{grid-template-columns:minmax(0,1fr)}.bkart{display:none}}
+@media(max-width:560px){.row{grid-template-columns:minmax(0,1fr) auto}.row .p{grid-column:1;grid-row:2}.row .stp{grid-row:1/3;grid-column:2}.f{grid-template-columns:minmax(0,1fr)}.form{padding:24px 18px}}
 </style>
-<section id="book">
- <div class="wrap">
-  <form class="bk glass rv" id="bf">
-   <h2 data-sw="Andaa oda yako">Build your booking</h2>
-   <p data-sw="Chagua magari, weka mahali na muda, kisha tuma kwa WhatsApp. Tutathibitisha haraka.">Choose your vehicles, add a place and time, and send it on WhatsApp. We'll confirm quickly.</p>
+<section class="s" id="book">
+ <div class="wrap bk">
+  <div class="rv">
+   <div class="head" style="margin-bottom:20px">
+    <h2 data-sw="Andaa oda yako">Build your booking</h2>
+    <p data-sw="Chagua magari, weka mahali na muda, kisha tuma kwa WhatsApp. Tutathibitisha haraka.">Choose your vehicles, add a place and time, and send it on WhatsApp. We'll confirm quickly.</p>
+   </div>
+   <div class="bkart"><svg viewBox="0 0 200 220" aria-hidden="true"><ellipse cx="100" cy="208" rx="60" ry="8" fill="#0B3C5D" opacity=".15"/><g class="bob"><use href="#dotguy" x="20" y="20" width="160" height="160"/></g><rect x="128" y="40" width="54" height="80" rx="10" fill="#0B3C5D" transform="rotate(14 155 80)"/><rect x="134" y="50" width="42" height="56" rx="4" fill="#25d366" transform="rotate(14 155 80)"/></svg></div>
+  </div>
+  <form class="form rv" id="bf">
    <div id="rows"></div>
    <div class="f">
     <label class="w"><span data-sw="Mahali (eneo, jengo au maelekezo)">Location (area, building or directions)</span><input id="loc" type="text" autocomplete="street-address"></label>
@@ -268,49 +426,181 @@ if(d>=FROM&&d<=UNTIL){
    </div>
    <div class="tot"><span data-sw="Jumla ya makadirio">Estimated total</span><strong id="total">TZS 0</strong></div>
    <a class="btn o" id="send" href="#" aria-disabled="true" data-sw="Tuma kwa WhatsApp">Send on WhatsApp</a>
-   <p class="note" data-sw="Bei kwa shilingi za Tanzania. Bei ya mwisho inathibitishwa kwenye mtandao.">Prices in Tanzanian shillings. The final price is confirmed online.</p>
+   <p class="note" data-sw="Bei kwa shilingi za Tanzania. Bei ya mwisho inathibitishwa kwenye WhatsApp. Tunapatikana Dodoma pekee.">Prices in Tanzanian shillings. The final price is confirmed on WhatsApp. We serve Dodoma only.</p>
   </form>
  </div>
 </section>
 </main>
 
 <style>
-footer{background:rgba(3,18,30,.92);border-top:1px solid var(--line);padding:56px 0 34px}
+footer{background:var(--navy);color:#fff;padding:60px 0 30px;position:relative}
+footer::before{content:"";position:absolute;left:0;right:0;top:-30px;height:31px;background:radial-gradient(circle at 30px 0,transparent 30px,var(--navy) 31px) 0 0/60px 31px repeat-x}
 .ft{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:30px}
-.ft .logo{font-size:30px}
-.ft p{color:var(--soft);font-size:14px;margin:8px 0 0}
-.ft h4{font:600 15px Poppins,sans-serif;margin:0 0 10px}
-.ft a{text-decoration:none;color:var(--soft)}.ft a:hover{color:#fff}
-.legal{margin-top:40px;padding-top:20px;border-top:1px solid var(--line);font-size:13px;color:var(--soft);display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+.ft .logo{color:#fff;font-size:32px}
+.ft p{color:#bfe3ee;font-size:14px;margin:8px 0 0}
+.ft h4{font:600 15px Poppins,sans-serif;margin:0 0 10px;color:var(--orange)}
+.ft a{text-decoration:none;color:#bfe3ee}.ft a:hover{color:#fff}
+.legal{margin-top:40px;padding-top:20px;border-top:1px solid #2b6488;font-size:13px;color:#bfe3ee;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 @media(max-width:760px){.ft{grid-template-columns:minmax(0,1fr)}}
 </style>
 <footer>
  <div class="wrap">
   <div class="ft">
-   <div><a class="logo" href="#hero">dot<span class="dot">.</span><span class="t">fleet</span></a><p>MOBILE CAR &amp; FLEET CARE</p><p>Tunakuja ulipo – We come to you</p></div>
-   <div><h4 data-sw="Wasiliana nasi">Contact</h4><p>WhatsApp / <span data-sw="Simu">Phone</span>: +255 747 604 186</p><p>info@dotfleet.co.tz</p><p><a href="https://dotfleet.co.tz">dotfleet.co.tz</a></p></div>
-   <div><h4 data-sw="Tunapatikana">Where we work</h4><p data-sw="Dodoma, Tanzania">Dodoma, Tanzania</p></div>
+   <div><a class="logo" href="#hero">dot<i>.</i><b>fleet</b></a><p>MOBILE CAR &amp; FLEET CARE</p><p>Tunakuja ulipo – We come to you</p></div>
+   <div><h4 data-sw="Wasiliana nasi">Contact</h4><p>WhatsApp / <span data-sw="Simu">Phone</span>: +255 676 001 788</p><p>WhatsApp: +255 747 604 186</p><p>info@dotfleet.co.tz</p><p><a href="https://dotfleet.co.tz">www.dotfleet.co.tz</a></p></div>
+   <div><h4 data-sw="Tunapatikana">Where we work</h4><p data-sw="Tunapatikana Dodoma pekee: nyumbani, ofisini na maegesho ya taasisi.">Dodoma only: homes, offices and institutional car parks.</p></div>
   </div>
-  <div class="legal"><span>DOT.FLEET TZ · BRELA Reg. No. 725668</span><span>© 2026 dot.fleet</span></div>
+  <div class="legal"><span>DOT.FLEET TZ · BRELA Reg. No. 725668</span><span>© <span id="yr">2027</span> dot.fleet</span></div>
  </div>
 </footer>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+<style>
+#chatBtn{position:fixed;right:20px;bottom:20px;z-index:40;width:66px;height:66px;border-radius:50%;border:3px solid var(--navy);background:#fff;box-shadow:4px 4px 0 var(--navy),0 10px 30px rgba(11,60,93,.25);cursor:pointer;padding:6px;transition:transform .25s}
+#chatBtn:hover{transform:translateY(-3px) rotate(-6deg)}
+#chatBtn svg{width:100%;height:100%;display:block}
+#chatBtn .ping{position:absolute;top:-4px;right:-4px;width:20px;height:20px;border-radius:50%;background:var(--teal);border:3px solid #fff}
+#chatBtn .ping::after{content:"";position:absolute;inset:-3px;border-radius:50%;border:3px solid var(--teal);animation:ping 1.8s infinite}
+@keyframes ping{to{transform:scale(2);opacity:0}}
+#chatHint{position:fixed;right:96px;bottom:34px;z-index:40;background:var(--navy);color:#fff;font:600 14px Poppins,sans-serif;padding:8px 14px;border-radius:14px 14px 4px 14px;animation:pop .6s 2.5s both;pointer-events:none}
+#chat{position:fixed;right:20px;bottom:100px;z-index:41;width:min(380px,calc(100vw - 24px));height:min(560px,calc(100vh - 130px));display:flex;flex-direction:column;background:#fff;border:3px solid var(--navy);border-radius:26px;box-shadow:8px 8px 0 var(--navy),0 20px 60px rgba(11,60,93,.3);overflow:hidden;transform-origin:bottom right;transition:transform .3s cubic-bezier(.3,1.4,.5,1),opacity .2s}
+#chat[hidden]{display:flex;transform:scale(.4);opacity:0;pointer-events:none;visibility:hidden}
+.ch-h{display:flex;align-items:center;gap:12px;padding:14px 14px 14px 16px;background:var(--navy);color:#fff}
+.ch-h svg{width:42px;height:42px;flex:none}
+.ch-h b{display:block;font:700 16px Poppins,sans-serif}.ch-h small{display:block;color:#bfe3ee;font-size:12px;line-height:1.35}
+.ch-h button{margin-left:auto;width:40px;height:40px;border-radius:50%;border:0;background:rgba(255,255,255,.12);color:#fff;font-size:20px;cursor:pointer}
+#chLog{flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:10px;background:var(--sky)}
+.msg{max-width:85%;padding:10px 14px;border-radius:18px;font-size:15px;line-height:1.45;white-space:pre-line;animation:pop .35s both}
+.msg.b{align-self:flex-start;background:#fff;border:2px solid #cfe2ea;border-bottom-left-radius:6px}
+.msg.u{align-self:flex-end;background:var(--navy);color:#fff;border-bottom-right-radius:6px}
+.msg a.btn{min-height:42px;padding:0 16px;font-size:14px;margin-top:10px}
+.typing{align-self:flex-start;display:flex;gap:4px;padding:12px 14px;background:#fff;border-radius:18px;border:2px solid #cfe2ea}
+.typing i{width:7px;height:7px;border-radius:50%;background:var(--teal);animation:tdot 1s infinite}.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+@keyframes tdot{50%{transform:translateY(-5px);opacity:.5}}
+#chChips{display:flex;gap:8px;padding:10px 12px;overflow-x:auto;background:#fff;border-top:2px solid #e3eff4;scrollbar-width:none}
+#chChips button{flex:none;min-height:38px;padding:0 14px;border-radius:999px;border:2px solid var(--navy);background:#fff;color:var(--navy);font:600 13px Inter,sans-serif;cursor:pointer}
+#chChips button:hover{background:var(--orange)}
+#chForm{display:flex;gap:8px;padding:10px 12px 12px;background:#fff}
+#chIn{flex:1;height:46px;border-radius:999px;border:2px solid #cfe2ea;padding:0 16px;font:16px Inter,sans-serif;color:var(--navy)}
+#chIn:focus{border-color:var(--teal)}
+#chForm button{width:46px;height:46px;border-radius:50%;border:0;background:var(--orange);cursor:pointer;display:grid;place-items:center}
+@media(max-width:520px){#chat{right:12px;bottom:92px}#chatHint{display:none}}
+</style>
+<button id="chatBtn" type="button" aria-label="Open support chat" aria-expanded="false" aria-controls="chat"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#dotguy"/></svg><span class="ping"></span></button>
+<div id="chatHint" aria-hidden="true">Need help? · Msaada?</div>
+<section id="chat" role="dialog" aria-label="dot.fleet support chat" hidden>
+ <div class="ch-h"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#dotguy"/></svg><div><b id="chTitle">dot.fleet support</b><small id="chSub">Quick answers · our team replies on WhatsApp</small></div><button type="button" id="chX" aria-label="Close chat">×</button></div>
+ <div id="chLog" aria-live="polite"></div>
+ <div id="chChips"></div>
+ <form id="chForm" autocomplete="off"><input id="chIn" type="text" aria-label="Type your question" placeholder="Type your question…"><button type="submit" aria-label="Send"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0B3C5D" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15M13 6l6 6-6 6"/></svg></button></form>
+</section>
 <script>
 {
-const WA='255747604186';
+/* Support chat: answers common questions here, hands everything else to WhatsApp. Edit answers in FAQ. */
+const WA='255676001788';
+const $=i=>document.getElementById(i);
+const L=()=>document.documentElement.lang==='sw'?'sw':'en';
+const UI={en:{title:'dot.fleet support',sub:'Quick answers · our team replies on WhatsApp',ph:'Type your question…',hi:'Hi! I\'m the dot.fleet helper. Ask me about prices, booking, where we work or fleet contracts. For anything else I\'ll connect you to our team on WhatsApp.',miss:'Good question. Our team can answer that best. Tap below to send it to us on WhatsApp.',wa:'Ask on WhatsApp',hello:'Hello dot.fleet, I have a question from your website:'},
+ sw:{title:'Msaada wa dot.fleet',sub:'Majibu ya haraka · timu yetu inajibu WhatsApp',ph:'Andika swali lako…',hi:'Habari! Mimi ni msaidizi wa dot.fleet. Niulize kuhusu bei, kuagiza, tunapopatikana au mikataba ya magari ya taasisi. Kwa mengine nitakuunganisha na timu yetu WhatsApp.',miss:'Swali zuri. Timu yetu itakujibu vizuri zaidi. Bonyeza hapa chini kulituma WhatsApp.',wa:'Uliza WhatsApp',hello:'Habari dot.fleet, nina swali kutoka kwenye tovuti yenu:'}};
+const FAQ=[
+ {k:/price|cost|how much|charge|rate|bei|gharama|shilingi|tzs|kiasi/i,chip:['Prices','Bei'],
+  a:['Our prices:\n• Car normal wash (saloon, SUV): TZS 16,000\n• Motorcycle normal wash: TZS 10,000\n• Car detailing: TZS 130,000\n• Fleet contracts: on quote\nWe confirm the final price on WhatsApp before we start.','Bei zetu:\n• Uoshaji wa kawaida – gari (saloon, SUV): TZS 16,000\n• Uoshaji wa kawaida – pikipiki: TZS 10,000\n• Usafi wa kina (detailing) – gari: TZS 130,000\n• Mikataba ya magari ya taasisi: kwa nukuu\nTunathibitisha bei ya mwisho WhatsApp kabla ya kuanza.']},
+ {k:/book|order|appoint|schedule|reserve|agiza|oda|kuweka|nafasi/i,chip:['How to book','Jinsi ya kuagiza'],link:'#book',
+  a:['Booking takes a minute: choose your vehicles in the booking form, add your location, date and time, then tap "Send on WhatsApp". We confirm quickly.','Kuagiza ni dakika moja: chagua magari kwenye fomu ya kuagiza, weka mahali, tarehe na muda, kisha bonyeza "Tuma kwa WhatsApp". Tutathibitisha haraka.'],
+  btn:['Open booking form','Fungua fomu ya kuagiza']},
+ {k:/where|area|location|dodoma|come to|town|city|wapi|eneo|mahali|mji|mnapatikana|tunapatikana/i,chip:['Where we work','Tunapatikana wapi'],
+  a:['We serve Dodoma only, and we come to you: your home, your office or your institution\'s car park.','Tunapatikana Dodoma pekee, na tunakuja ulipo: nyumbani, ofisini au kwenye maegesho ya taasisi yako.']},
+ {k:/fleet|company|ministry|office cars|institution|contract|corporate|wizara|kampuni|taasisi|mkataba|magari mengi/i,chip:['Fleet contracts','Magari ya taasisi'],link:'#fleet',
+  a:['We wash whole fleets for ministries and companies where the vehicles park, on a set schedule with one monthly invoice from DOT.FLEET TZ. Prices depend on fleet size and how often you need us.','Tunaosha magari ya wizara na makampuni yakiwa kwenye maegesho yao, kwa ratiba maalum na ankara moja ya kila mwezi kutoka DOT.FLEET TZ. Bei inategemea idadi ya magari na mara ngapi.'],
+  btn:['Request a fleet quote','Omba nukuu']},
+ {k:/pay|payment|mpesa|m-pesa|cash|bank|tigo|airtel|lipa|malipo|pesa|fedha/i,chip:['Payment','Malipo'],
+  a:['You can pay by mobile money, bank transfer or cash.','Unaweza kulipa kwa pesa ya simu, kuhamisha benki au taslimu.']},
+ {k:/detail|deep clean|polish|interior|usafi wa kina/i,chip:['Detailing','Usafi wa kina'],
+  a:['Detailing (TZS 130,000 for a car) is a deep clean inside and out to bring the finish back to its best.','Usafi wa kina (TZS 130,000 kwa gari) ni usafi wa kina ndani na nje ili gari lirudi kung\'aa.']},
+ {k:/human|person|someone|agent|talk|call|phone|number|contact|mtu|ongea|piga|simu|namba|wasiliana/i,chip:['Talk to us','Ongea nasi'],
+  a:['Reach our team on WhatsApp or phone:\n• +255 676 001 788\n• +255 747 604 186 (WhatsApp)\n• info@dotfleet.co.tz','Wasiliana na timu yetu WhatsApp au simu:\n• +255 676 001 788\n• +255 747 604 186 (WhatsApp)\n• info@dotfleet.co.tz'],wa:true},
+ {k:/^(hi|hello|hey|habari|mambo|salama|jambo|hujambo|niaje|shikamoo)\b/i,
+  a:['Hello! How can I help you today?','Habari! Nikusaidie nini leo?']}
+];
+const log=$('chLog');let started=false,lastQ='';
+const waLink=q=>'https://wa.me/'+WA+'?text='+encodeURIComponent(UI[L()].hello+(q?'\n'+q:''));
+function add(text,who,extra){
+ const m=document.createElement('div');m.className='msg '+who;m.textContent=text;
+ if(extra){const a=document.createElement('a');a.className='btn '+(extra.wa?'o':'n');a.textContent=extra.label;a.href=extra.href;
+  if(extra.local)a.addEventListener('click',()=>toggle(false));m.appendChild(document.createElement('br'));m.appendChild(a)}
+ log.appendChild(m);log.scrollTop=log.scrollHeight;
+}
+function botSay(text,extra){
+ const t=document.createElement('div');t.className='typing';t.innerHTML='<i></i><i></i><i></i>';log.appendChild(t);log.scrollTop=log.scrollHeight;
+ setTimeout(()=>{t.remove();add(text,'b',extra)},matchMedia('(prefers-reduced-motion: reduce)').matches?0:650);
+}
+function answer(q){
+ const i=L()==='sw'?1:0;lastQ=q;
+ const f=FAQ.find(x=>x.k.test(q));
+ if(!f){botSay(UI[L()].miss,{label:UI[L()].wa,href:waLink(q),wa:true});return}
+ let extra=null;
+ if(f.wa)extra={label:UI[L()].wa,href:waLink(''),wa:true};
+ else if(f.link==='#fleet')extra={label:f.btn[i],href:document.getElementById('fq').href,wa:true};
+ else if(f.link)extra={label:f.btn[i],href:f.link,local:true};
+ botSay(f.a[i],extra);
+}
+function chips(){
+ const i=L()==='sw'?1:0;
+ $('chChips').innerHTML='';
+ FAQ.filter(f=>f.chip).forEach(f=>{const b=document.createElement('button');b.type='button';b.textContent=f.chip[i];
+  b.addEventListener('click',()=>{add(f.chip[i],'u');answer(f.chip[0]+' '+f.chip[1])});$('chChips').appendChild(b)});
+}
+function texts(){const u=UI[L()];$('chTitle').textContent=u.title;$('chSub').textContent=u.sub;$('chIn').placeholder=u.ph;chips()}
+function toggle(open){
+ $('chat').hidden=!open;$('chatBtn').setAttribute('aria-expanded',open);$('chatHint')?.remove();
+ if(open){texts();if(!started){started=true;botSay(UI[L()].hi)}setTimeout(()=>$('chIn').focus(),300)}
+}
+$('chatBtn').addEventListener('click',()=>toggle($('chat').hidden));
+$('chX').addEventListener('click',()=>toggle(false));
+addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('chat').hidden)toggle(false)});
+$('chForm').addEventListener('submit',e=>{e.preventDefault();const q=$('chIn').value.trim();if(!q)return;add(q,'u');$('chIn').value='';answer(q)});
+$('lang').addEventListener('click',()=>setTimeout(texts,0));
+setTimeout(()=>$('chatHint')?.remove(),9000);
+}
+</script>
+<canvas id="confetti" style="position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:30" aria-hidden="true"></canvas>
+
+<script>
+{
+const WA='255676001788';
 const SERVICES=[
  {id:'car',en:'Car normal wash (saloon, SUV)',sw:'Uoshaji wa kawaida – gari (saloon, SUV)',price:16000},
  {id:'moto',en:'Motorcycle normal wash',sw:'Uoshaji wa kawaida – pikipiki',price:10000},
  {id:'det',en:'Car detailing',sw:'Usafi wa kina – gari (detailing)',price:130000}
 ];
+/* New Year greeting: shows from FROM to UNTIL, then hides itself. */
+const FROM=20261215,NEWYEAR=20270101,UNTIL=20270115;
+
 const $=i=>document.getElementById(i);
 const fmt=n=>'TZS '+n.toLocaleString('en-US');
-let lang='en';
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let lang='en';
+const now=new Date(),today=now.getFullYear()*10000+(now.getMonth()+1)*100+now.getDate();
+$('yr').textContent=Math.max(2027,now.getFullYear());
+
+/* greeting */
+let season=false;
+if(today>=FROM&&today<=UNTIL){
+ season=true;const ny=today>=NEWYEAR;
+ const t=ny?['Heri ya Mwaka Mpya <span>2027</span>!','Heri ya Mwaka Mpya <span>2027</span>!']:["Season's greetings from dot.fleet!",'Heri ya sikukuu za mwisho wa mwaka!'];
+ const s=ny?['Happy New Year! Start 2027 with a clean car.','Anza mwaka 2027 na gari safi.']:['Wishing you a bright, happy 2027.','Tunakutakia heri na fanaka mwaka 2027.'];
+ $('gT').innerHTML=t[0];$('gT').dataset.html=JSON.stringify(t);$('gS').textContent=s[0];$('gS').dataset.sw=s[1];
+ let closed=false;try{closed=sessionStorage.getItem('df-greet')==='x'}catch(e){}
+ if(!closed)$('greet').hidden=false;
+ $('gX').addEventListener('click',()=>{$('greet').hidden=true;try{sessionStorage.setItem('df-greet','x')}catch(e){}});
+}
+
+/* marquee */
+const MQ=['Tunakuja ulipo','We come to you','Dodoma pekee','Car TZS 16,000','Motorcycle TZS 10,000','Detailing TZS 130,000','Fleet contracts'];
+$('mq').innerHTML=[...MQ,...MQ].map(x=>`<span>${x}</span>`).join('');
 
 /* booking rows */
-$('rows').innerHTML=SERVICES.map(s=>`<div class="row"><span data-sw="${s.sw}">${s.en}</span><span class="pr">${fmt(s.price)}</span><div class="stp"><button type="button" data-k="${s.id}" data-d="-1" aria-label="Fewer">−</button><input id="q-${s.id}" type="number" min="0" max="50" value="0" inputmode="numeric" aria-label="${s.en} quantity"><button type="button" data-k="${s.id}" data-d="1" aria-label="More">+</button></div></div>`).join('');
+$('rows').innerHTML=SERVICES.map(s=>`<div class="row"><span data-sw="${s.sw}">${s.en}</span><span class="p">${fmt(s.price)}</span><div class="stp"><button type="button" data-k="${s.id}" data-d="-1" aria-label="Fewer">−</button><input id="q-${s.id}" type="number" min="0" max="50" value="0" inputmode="numeric" aria-label="${s.en} quantity"><button type="button" data-k="${s.id}" data-d="1" aria-label="More">+</button></div></div>`).join('');
 
 /* language */
 const tr=[...document.querySelectorAll('[data-sw]')];
@@ -318,9 +608,10 @@ tr.forEach(e=>e.dataset.en=e.textContent);
 $('lang').addEventListener('click',()=>{
  lang=lang==='en'?'sw':'en';
  tr.forEach(e=>e.textContent=e.dataset[lang]);
+ if($('gT').dataset.html)$('gT').innerHTML=JSON.parse($('gT').dataset.html)[lang==='en'?0:1];
  document.documentElement.lang=lang;
  $('lang').innerHTML=lang==='en'?'<b>EN</b> / SW':'EN / <b>SW</b>';
- update();
+ update();setFq();
 });
 
 /* booking logic */
@@ -343,209 +634,51 @@ $('rows').addEventListener('click',e=>{
 });
 $('bf').addEventListener('input',update);
 $('bf').addEventListener('submit',e=>e.preventDefault());
-const fq=()=>lang==='en'?'Hello dot.fleet, I would like a fleet washing quote.\nOrganisation:\nNumber of vehicles:\nHow often:\nLocation:':'Habari dot.fleet, ningependa nukuu ya kuosha magari ya taasisi.\nTaasisi:\nIdadi ya magari:\nMara ngapi:\nMahali:';
-$('fq').addEventListener('pointerenter',()=>$('fq').href='https://wa.me/'+WA+'?text='+encodeURIComponent(fq()));
-$('fq').href='https://wa.me/'+WA+'?text='+encodeURIComponent(fq());
-$('lang').addEventListener('click',()=>$('fq').href='https://wa.me/'+WA+'?text='+encodeURIComponent(fq()));
-update();
-
-/* header + reveal + tilt */
-addEventListener('scroll',()=>$('top').classList.toggle('s',scrollY>30),{passive:true});
-const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.15});
-document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%4)*90+'ms';io.observe(el)});
-document.querySelectorAll('.tilt').forEach(c=>{
- c.addEventListener('pointermove',e=>{
-  if(reduce)return;const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
-  c.style.transitionDelay='0ms';c.style.transform=`perspective(900px) rotateY(${x*12}deg) rotateX(${-y*12}deg)`;
-  c.style.setProperty('--mx',(x+.5)*100+'%');c.style.setProperty('--my',(y+.5)*100+'%');
- });
- c.addEventListener('pointerleave',()=>c.style.transform='');
-});
-
-/* ---------- 3D scene ---------- */
-const load=$('load');
-if(!window.THREE){load.textContent='3D scene unavailable – showing the flat version.';setTimeout(()=>load.style.opacity=0,3000)}
-else{
- const canvas=$('scene');
- let renderer;
- try{renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:true})}catch(err){renderer=null}
- if(!renderer){load.textContent='3D needs WebGL – showing the flat version.'}
- else{
- renderer.setPixelRatio(Math.min(devicePixelRatio,2));
- renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;
- renderer.outputEncoding=THREE.sRGBEncoding;
- renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.1;
- const scene=new THREE.Scene();
- scene.fog=new THREE.FogExp2(0x062438,0.045);
- const cam=new THREE.PerspectiveCamera(40,1,0.1,200);
-
- /* lights */
- scene.add(new THREE.HemisphereLight(0xbfe9ff,0x041a2b,0.55));
- const key=new THREE.DirectionalLight(0xffffff,1.25);key.position.set(5,9,6);key.castShadow=true;
- key.shadow.mapSize.set(1024,1024);Object.assign(key.shadow.camera,{left:-6,right:6,top:6,bottom:-6});scene.add(key);
- const rim=new THREE.PointLight(0x1CA7C4,2.2,18);rim.position.set(-4,3,-4);scene.add(rim);
- const fill=new THREE.PointLight(0x1CA7C4,1,14);fill.position.set(4,1.5,4);scene.add(fill);
-
- /* platform */
- const plat=new THREE.Mesh(new THREE.CylinderGeometry(3.4,3.6,0.2,72),new THREE.MeshStandardMaterial({color:0x0a2c45,metalness:.6,roughness:.35}));
- plat.position.y=-0.1;plat.receiveShadow=true;scene.add(plat);
- const ringMat=new THREE.MeshBasicMaterial({color:0x1CA7C4});
- const ring=new THREE.Mesh(new THREE.TorusGeometry(3.42,0.03,8,160),ringMat);ring.rotation.x=Math.PI/2;ring.position.y=0.01;scene.add(ring);
- const arc=new THREE.Mesh(new THREE.TorusGeometry(2.95,0.018,6,120,Math.PI*0.6),new THREE.MeshBasicMaterial({color:0xF2B134}));arc.rotation.x=Math.PI/2;arc.position.y=0.02;scene.add(arc);
- const arc2=arc.clone();arc2.rotation.z=Math.PI;scene.add(arc2);
-
- /* city dot grid */
- {const pts=[];for(let i=-34;i<=34;i++)for(let j=-34;j<=34;j++){const x=i*.7,z=j*.7;if(Math.hypot(x,z)>3.9)pts.push(x,-0.2,z)}
-  const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(pts,3));
-  scene.add(new THREE.Points(g,new THREE.PointsMaterial({color:0x1CA7C4,size:.05,transparent:true,opacity:.55})));}
-
- /* route across the "city" */
- const route=new THREE.CatmullRomCurve3([[7.5,0,1],[6,0,6],[1,0,8.5],[-5,0,7],[-8.5,0,1.5],[-7,0,-5.5],[-1.5,0,-8.5],[4.5,0,-7],[8,0,-3.5]].map(p=>new THREE.Vector3(p[0],-0.15,p[2])),true,'catmullrom',.4);
- const rl=new THREE.Line(new THREE.BufferGeometry().setFromPoints(route.getPoints(300)),new THREE.LineDashedMaterial({color:0xF2B134,dashSize:.3,gapSize:.2,transparent:true,opacity:.8}));
- rl.computeLineDistances();scene.add(rl);
- const pinMat=new THREE.MeshStandardMaterial({color:0x1CA7C4,emissive:0x1CA7C4,emissiveIntensity:.6});
- [.08,.3,.52,.74].forEach(u=>{const p=route.getPointAt(u);const pin=new THREE.Mesh(new THREE.CylinderGeometry(.12,.12,.5,16),pinMat);pin.position.set(p.x,.1,p.z);scene.add(pin);
-  const halo=new THREE.Mesh(new THREE.RingGeometry(.25,.32,32),new THREE.MeshBasicMaterial({color:0x1CA7C4,transparent:true,opacity:.6,side:THREE.DoubleSide}));halo.rotation.x=-Math.PI/2;halo.position.set(p.x,-.12,p.z);scene.add(halo)});
- const van=new THREE.Mesh(new THREE.SphereGeometry(.2,24,24),new THREE.MeshBasicMaterial({color:0xF2B134}));scene.add(van);
- const vanLight=new THREE.PointLight(0xF2B134,1.5,4);van.add(vanLight);
-
- /* the car */
- const car=new THREE.Group();
- {
-  const s=new THREE.Shape();
-  s.moveTo(-2.2,.5);s.lineTo(2.1,.5);s.quadraticCurveTo(2.32,.55,2.28,.85);s.lineTo(2.2,1);s.quadraticCurveTo(1.7,1.12,1.15,1.12);
-  s.lineTo(.5,1.62);s.quadraticCurveTo(.4,1.68,.2,1.68);s.lineTo(-1.75,1.68);s.quadraticCurveTo(-2.1,1.66,-2.18,1.4);s.lineTo(-2.28,.9);s.quadraticCurveTo(-2.32,.55,-2.2,.5);
-  const bg=new THREE.ExtrudeGeometry(s,{depth:1.6,bevelEnabled:true,bevelThickness:.12,bevelSize:.1,bevelSegments:6,curveSegments:20});bg.translate(0,0,-.8);
-  const paint=new THREE.MeshStandardMaterial({color:0xf3f7fa,metalness:.45,roughness:.22});
-  const body=new THREE.Mesh(bg,paint);body.castShadow=true;car.add(body);
-  const gs=new THREE.Shape();gs.moveTo(1.02,1.17);gs.lineTo(.47,1.57);gs.lineTo(-1.7,1.59);gs.quadraticCurveTo(-1.98,1.57,-2.04,1.38);gs.lineTo(-2.04,1.17);gs.lineTo(1.02,1.17);
-  const gg=new THREE.ExtrudeGeometry(gs,{depth:1.86,bevelEnabled:false});gg.translate(0,0,-.93);
-  const glassM=new THREE.MeshStandardMaterial({color:0x06202f,metalness:.9,roughness:.08});
-  car.add(new THREE.Mesh(gg,glassM));
-  const ws=new THREE.Group();ws.position.set(.9,1.47,0);ws.rotation.z=.915;
-  const wsm=new THREE.Mesh(new THREE.PlaneGeometry(1.62,.8),glassM);wsm.rotation.y=Math.PI/2;ws.add(wsm);car.add(ws);
-  const stripe=new THREE.Mesh(new THREE.BoxGeometry(3.9,.07,1.87),new THREE.MeshStandardMaterial({color:0x1CA7C4,emissive:0x1CA7C4,emissiveIntensity:.35}));stripe.position.set(-.05,.98,0);car.add(stripe);
-  const logo=new THREE.Mesh(new THREE.CylinderGeometry(.11,.11,1.88,24),new THREE.MeshStandardMaterial({color:0xF2B134,emissive:0xF2B134,emissiveIntensity:.5}));logo.rotation.x=Math.PI/2;logo.position.set(-.4,.76,0);car.add(logo);
-  const skirt=new THREE.Mesh(new THREE.BoxGeometry(4.2,.14,1.7),new THREE.MeshStandardMaterial({color:0x10212c,roughness:.8}));skirt.position.y=.52;car.add(skirt);
-  const tireM=new THREE.MeshStandardMaterial({color:0x111418,roughness:.9}),rimM=new THREE.MeshStandardMaterial({color:0xc9d3da,metalness:.9,roughness:.2});
-  [1.35,-1.4].forEach(x=>[.86,-.86].forEach(z=>{
-   const w=new THREE.Group();w.position.set(x,.43,z);
-   const t=new THREE.Mesh(new THREE.TorusGeometry(.3,.13,16,40),tireM);t.castShadow=true;w.add(t);
-   const r=new THREE.Mesh(new THREE.CylinderGeometry(.27,.27,.2,28),rimM);r.rotation.x=Math.PI/2;w.add(r);
-   car.add(w);
-  }));
-  const hl=new THREE.MeshStandardMaterial({color:0xffffff,emissive:0xdff6ff,emissiveIntensity:2});
-  const tl=new THREE.MeshStandardMaterial({color:0xff3b3b,emissive:0xff2020,emissiveIntensity:1.5});
-  [.55,-.55].forEach(z=>{const h=new THREE.Mesh(new THREE.BoxGeometry(.08,.1,.42),hl);h.position.set(2.33,.88,z);car.add(h);
-   const b=new THREE.Mesh(new THREE.BoxGeometry(.08,.14,.36),tl);b.position.set(-2.36,1.05,z);car.add(b)});
- }
- scene.add(car);
-
- /* water spray */
- const N=1500,pos=new Float32Array(N*3),vel=new Float32Array(N*3),life=new Float32Array(N);
- const sprayG=new THREE.BufferGeometry();sprayG.setAttribute('position',new THREE.BufferAttribute(pos,3));
- const sprayM=new THREE.PointsMaterial({color:0xc6f1ff,size:.055,transparent:true,opacity:.85,blending:THREE.AdditiveBlending,depthWrite:false});
- scene.add(new THREE.Points(sprayG,sprayM));
- const nozzles=[new THREE.Vector3(),new THREE.Vector3()];
- function spawn(i,t){
-  const n=nozzles[i%2],tx=(Math.random()-.5)*3.8,ty=.7+Math.random()*1,tz=(Math.random()-.5)*1.6;
-  let dx=tx-n.x,dy=ty-n.y,dz=tz-n.z;const l=Math.hypot(dx,dy,dz)||1,sp=4.5+Math.random()*2;
-  pos[i*3]=n.x;pos[i*3+1]=n.y;pos[i*3+2]=n.z;
-  vel[i*3]=dx/l*sp+(Math.random()-.5)*.6;vel[i*3+1]=dy/l*sp+1.2;vel[i*3+2]=dz/l*sp+(Math.random()-.5)*.6;life[i]=Math.random()*1.2;
- }
- /* bubbles */
- const bubM=new THREE.MeshPhongMaterial({color:0x9fe6f7,specular:0xffffff,shininess:120,transparent:true,opacity:.28,depthWrite:false});
- const bubG=new THREE.SphereGeometry(1,20,20),bubs=[];
- for(let i=0;i<46;i++){const m=new THREE.Mesh(bubG,bubM);const r=3+Math.random()*7,a=Math.random()*6.28;m.position.set(Math.cos(a)*r,Math.random()*6,Math.sin(a)*r);m.scale.setScalar(.05+Math.random()*.16);m.userData.s=.2+Math.random()*.5;scene.add(m);bubs.push(m)}
- /* orbiting brand dot */
- const orb=new THREE.Mesh(new THREE.SphereGeometry(.2,32,32),new THREE.MeshBasicMaterial({color:0xF2B134}));
- const orbL=new THREE.PointLight(0xF2B134,2,6);orb.add(orbL);scene.add(orb);
-
-
- /* ---- season: glowing 2027 + fireworks (only while the greeting is on) ---- */
- const season=window.DF_SEASON?(()=>{
-  const cv=document.createElement('canvas');cv.width=1024;cv.height=420;const cx=cv.getContext('2d');
-  const tex=new THREE.CanvasTexture(cv);
-  const draw=()=>{cx.clearRect(0,0,1024,420);cx.textAlign='center';cx.textBaseline='middle';
-   cx.font='800 300px Poppins, Arial, sans-serif';cx.shadowColor='rgba(28,167,196,.9)';cx.shadowBlur=40;
-   const gr=cx.createLinearGradient(0,60,0,360);gr.addColorStop(0,'#ffffff');gr.addColorStop(1,'#F2B134');
-   cx.fillStyle=gr;cx.fillText('2027',512,220);tex.needsUpdate=true};
-  draw();if(document.fonts)document.fonts.ready.then(draw);
-  const spr=new THREE.Sprite(new THREE.SpriteMaterial({map:tex,transparent:true,depthWrite:false,toneMapped:false}));
-  spr.scale.set(3.2,1.31,1);spr.position.set(0,3.4,0);scene.add(spr);
-  const COLS=[new THREE.Color(0xF2B134),new THREE.Color(0x1CA7C4),new THREE.Color(0xffffff)];
-  const P=110,bursts=[];
-  for(let b=0;b<7;b++){
-   const g=new THREE.BufferGeometry(),p=new Float32Array(P*3),c=new Float32Array(P*3);
-   g.setAttribute('position',new THREE.BufferAttribute(p,3));g.setAttribute('color',new THREE.BufferAttribute(c,3));
-   const m=new THREE.PointsMaterial({size:.09,vertexColors:true,transparent:true,opacity:0,blending:THREE.AdditiveBlending,depthWrite:false});
-   const pts=new THREE.Points(g,m);scene.add(pts);bursts.push({g,p,c,m,v:new Float32Array(P*3),age:9});
-  }
-  let next=0,nb=0;
-  function fire(){const B=bursts[nb++%bursts.length],ox=(Math.random()-.5)*8,oy=4.2+Math.random()*2.2,oz=(Math.random()-.5)*5;
-   const col=COLS[Math.floor(Math.random()*3)],col2=COLS[Math.floor(Math.random()*3)];
-   for(let i=0;i<P;i++){const u=Math.random()*2-1,a=Math.random()*6.283,r=Math.sqrt(1-u*u),sp=2.2+Math.random()*1.4;
-    B.p[i*3]=ox;B.p[i*3+1]=oy;B.p[i*3+2]=oz;B.v[i*3]=r*Math.cos(a)*sp;B.v[i*3+1]=u*sp;B.v[i*3+2]=r*Math.sin(a)*sp;
-    const cc=i%3?col:col2;B.c[i*3]=cc.r;B.c[i*3+1]=cc.g;B.c[i*3+2]=cc.b}
-   B.g.attributes.color.needsUpdate=true;B.age=0}
-  return function(dt,el,k){
-   const vis=Math.max(0,1-k*1.2);
-   spr.material.opacity=vis;spr.position.y=3.4+Math.sin(el*1.2)*.12;spr.visible=vis>0.01;
-   if(reduce)return;
-   next-=dt;if(next<=0&&vis>0.05){fire();next=.55+Math.random()*.5}
-   bursts.forEach(B=>{if(B.age>2){B.m.opacity=0;return}B.age+=dt;
-    for(let i=0;i<P;i++){B.v[i*3+1]-=1.6*dt;B.v[i*3]*=.985;B.v[i*3+2]*=.985;B.p[i*3]+=B.v[i*3]*dt;B.p[i*3+1]+=B.v[i*3+1]*dt;B.p[i*3+2]+=B.v[i*3+2]*dt}
-    B.g.attributes.position.needsUpdate=true;B.m.opacity=Math.max(0,1-B.age/1.8)*vis});
-  };
- })():null;
- /* camera keyframes per section */
- const secs=['hero','services','how','fleet','book'].map($);
- const KD=[[[6.2,2.6,6.4],[-1.7,1.1,0]],[[-6.4,3.2,4.8],[2,.9,0]],[[.5,15,7],[-3,0,0]],[[5.6,1,-5.2],[1.6,1.1,0]],[[2.5,5.5,9.5],[-2.6,.8,0]]];
- const KM=[[[6.5,3.6,8.8],[0,-.7,0]],[[-7.2,4.2,6.2],[0,-.5,0]],[[.5,19,8],[0,-1,0]],[[6.2,1.6,-6.6],[0,-.3,0]],[[3,7.5,11.5],[0,-1,0]]];
- const cp=new THREE.Vector3(...KD[0][0]),ct=new THREE.Vector3(...KD[0][1]),gp=new THREE.Vector3(),gt=new THREE.Vector3();
- const ss=(a,b,x)=>{x=Math.min(1,Math.max(0,(x-a)/(b-a)));return x*x*(3-2*x)};
- let mob=false,mx=0,my=0,sprayW=1;
- function size(){const w=innerWidth,h=innerHeight;renderer.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();mob=w<820}
- addEventListener('resize',size);size();
- addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5},{passive:true});
- function target(){
-  const mid=scrollY+innerHeight*.5,K=mob?KM:KD;let k=0;
-  for(let i=0;i<secs.length;i++){const s=secs[i],top=s.offsetTop,h=s.offsetHeight;if(mid>=top){k=i+(i<secs.length-1?ss(.45,1,(mid-top)/h):0)}}
-  const a=Math.min(Math.floor(k),K.length-1),b=Math.min(a+1,K.length-1),f=k-a;
-  gp.fromArray(K[a][0]).lerp(new THREE.Vector3(...K[b][0]),f);gt.fromArray(K[a][1]).lerp(new THREE.Vector3(...K[b][1]),f);
-  sprayW=1-Math.min(1,Math.abs(k-.5)>1.2?1:0)*(k>1.4&&k<2.6?1:0);
-  return k;
- }
- for(let i=0;i<N;i++)spawn(i,0);
- const clock=new THREE.Clock();let el=0,first=true;
- function frame(){
-  const dt=Math.min(clock.getDelta(),.05);if(!reduce)el+=dt;
-  const k=target();
-  cp.lerp(gp,first?1:.055);ct.lerp(gt,first?1:.055);first=false;
-  cam.position.set(cp.x+mx*1.2,cp.y-my*.8,cp.z);cam.lookAt(ct);
-  car.rotation.y=-.5+k*.9+Math.sin(el*.3)*.08;
-  car.position.y=Math.sin(el*1.4)*.03;
-  ring.material.color.setHSL(.53,.75,.45+Math.sin(el*2)*.08);
-  arc.rotation.z=el*.5;arc2.rotation.z=el*.5+Math.PI;
-  orb.position.set(Math.cos(el*.7)*3.6,2.3+Math.sin(el*1.3)*.4,Math.sin(el*.7)*3.6);
-  const vp=route.getPointAt((el*.04)%1);van.position.set(vp.x,.1,vp.z);
-  const a1=el*.6;nozzles[0].set(Math.cos(a1)*2.8,2.5,Math.sin(a1)*2.8);nozzles[1].set(Math.cos(a1+Math.PI)*2.8,2.5,Math.sin(a1+Math.PI)*2.8);
-  const showSpray=k<1.6||k>3.4;sprayM.opacity+=((showSpray?.85:0)-sprayM.opacity)*.05;
-  if(!reduce){
-   for(let i=0;i<N;i++){life[i]+=dt;vel[i*3+1]-=9.8*dt;pos[i*3]+=vel[i*3]*dt;pos[i*3+1]+=vel[i*3+1]*dt;pos[i*3+2]+=vel[i*3+2]*dt;
-    if(pos[i*3+1]<.02||life[i]>1.4)spawn(i,el);}
-   sprayG.attributes.position.needsUpdate=true;
-   bubs.forEach(b=>{b.position.y+=b.userData.s*dt;b.position.x+=Math.sin(el+b.userData.s*10)*.002;if(b.position.y>7)b.position.y=-.2});
-  }
-  if(season)season(dt,el,k);
-  renderer.render(scene,cam);
-  if(!reduce||first)requestAnimationFrame(frame);
- }
- frame();
- if(reduce)addEventListener('scroll',()=>requestAnimationFrame(()=>{target();cp.copy(gp);ct.copy(gt);cam.position.copy(cp);cam.lookAt(ct);car.rotation.y=-.5;renderer.render(scene,cam)}),{passive:true});
- load.style.opacity=0;
- }
+function setFq(){
+ const m=lang==='en'?'Hello dot.fleet, I would like a fleet washing quote.\nOrganisation:\nNumber of vehicles:\nHow often:\nLocation (Dodoma):':'Habari dot.fleet, ningependa nukuu ya kuosha magari ya taasisi.\nTaasisi:\nIdadi ya magari:\nMara ngapi:\nMahali (Dodoma):';
+ $('fq').href='https://wa.me/'+WA+'?text='+encodeURIComponent(m);
 }
+setFq();update();
+
+/* header, reveal */
+addEventListener('scroll',()=>$('top').classList.toggle('s',scrollY>20),{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%4)*80+'ms';io.observe(el)});
+
+/* dusty-to-clean slider */
+const slide=$('slide');
+const setX=v=>slide.style.setProperty('--x',v+'%');
+$('cmpR').addEventListener('input',e=>setX(e.target.value));
+const cio=new IntersectionObserver(es=>{if(es[0].isIntersecting&&!reduce){cio.disconnect();let v=88;const t0=performance.now();
+ const step=t=>{const p=Math.min(1,(t-t0)/1400);v=88-(88-50)*(1-Math.pow(1-p,3));setX(v.toFixed(1));$('cmpR').value=v;if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)}},{threshold:.5});
+cio.observe(slide);
+
+/* road that draws itself */
+const rp=$('rpath'),L=rp.getTotalLength(),rdot=$('rdot'),road=$('road'),sts=[...document.querySelectorAll('.st')];
+rp.style.strokeDasharray=L;
+const STOPS=[.02,.33,.64,.98];
+$('pins').innerHTML=STOPS.map((u,i)=>{const p=rp.getPointAtLength(u*L);return `<circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="14" fill="#1CA7C4" stroke="#fff" stroke-width="4"/><text x="${p.x.toFixed(1)}" y="${(p.y+5).toFixed(1)}" text-anchor="middle" font-family="Poppins" font-weight="800" font-size="14" fill="#fff">${i+1}</text>`}).join('');
+function roadTick(){
+ const r=road.getBoundingClientRect(),vh=innerHeight;
+ let f=reduce?1:Math.min(1,Math.max(0,(vh*.85-r.top)/(vh*.7)));
+ rp.style.strokeDashoffset=L*(1-f);
+ const p=rp.getPointAtLength(f*L);rdot.setAttribute('transform',`translate(${p.x},${p.y})`);
+ sts.forEach((s,i)=>s.classList.toggle('on',f>=STOPS[i]-.03));
+}
+addEventListener('scroll',roadTick,{passive:true});addEventListener('resize',roadTick);roadTick();
+
+/* confetti for the New Year */
+const cv=$('confetti');
+if(season&&!reduce){
+ const cx=cv.getContext('2d'),C=['#F2B134','#1CA7C4','#0B3C5D','#ffffff','#0B7A89'];let W,H,ps=[],t0=performance.now();
+ const size=()=>{W=cv.width=innerWidth*devicePixelRatio;H=cv.height=innerHeight*devicePixelRatio};size();addEventListener('resize',size);
+ for(let i=0;i<170;i++)ps.push({x:Math.random()*W,y:-Math.random()*H*.6,w:(6+Math.random()*8)*devicePixelRatio,h:(4+Math.random()*6)*devicePixelRatio,c:C[i%5],vy:(2+Math.random()*3)*devicePixelRatio,vx:(Math.random()-.5)*2*devicePixelRatio,a:Math.random()*6,va:(Math.random()-.5)*.2,round:Math.random()<.3});
+ const draw=t=>{const el=t-t0;cx.clearRect(0,0,W,H);const fade=el>4500?Math.max(0,1-(el-4500)/1500):1;cx.globalAlpha=fade;
+  ps.forEach(p=>{p.y+=p.vy;p.x+=p.vx+Math.sin((p.y+p.a*50)/60);p.a+=p.va;cx.save();cx.translate(p.x,p.y);cx.rotate(p.a);cx.fillStyle=p.c;
+   if(p.round){cx.beginPath();cx.arc(0,0,p.w/2.4,0,6.283);cx.fill()}else cx.fillRect(-p.w/2,-p.h/2,p.w,p.h);cx.restore()});
+  if(fade>0)requestAnimationFrame(draw);else cv.remove()};
+ requestAnimationFrame(draw);
+}else cv.remove();
 }
 </script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
