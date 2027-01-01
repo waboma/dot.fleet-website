@@ -435,11 +435,20 @@ section.s{padding:100px 0}
 <style>
 footer{background:var(--navy);color:#fff;padding:60px 0 30px;position:relative}
 footer::before{content:"";position:absolute;left:0;right:0;top:-30px;height:31px;background:radial-gradient(circle at 30px 0,transparent 30px,var(--navy) 31px) 0 0/60px 31px repeat-x}
-.ft{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:30px}
+.ft{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr) minmax(0,1fr);gap:30px}
 .ft .logo{color:#fff;font-size:32px}
 .ft p{color:#bfe3ee;font-size:14px;margin:8px 0 0}
 .ft h4{font:600 15px Poppins,sans-serif;margin:0 0 10px;color:var(--orange)}
 .ft a{text-decoration:none;color:#bfe3ee}.ft a:hover{color:#fff}
+.ct{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.ci{display:flex;align-items:center;gap:14px;padding:8px 14px 8px 8px;border-radius:18px;text-decoration:none;color:#fff!important;transition:background .25s,transform .25s}
+.ci:hover{background:rgba(255,255,255,.08);transform:translateX(4px)}
+.ci small{display:block;font-size:12px;color:#bfe3ee;line-height:1.2}
+.ci>span:last-child{font:600 15px Poppins,sans-serif;overflow-wrap:anywhere}
+.ico{flex:none;width:46px;height:46px;border-radius:15px;display:grid;place-items:center;box-shadow:3px 3px 0 rgba(0,0,0,.25);transition:transform .3s cubic-bezier(.3,1.6,.5,1)}
+.ci:hover .ico{transform:rotate(-8deg) scale(1.08)}
+.ico svg{width:26px;height:26px}
+.ico.wa{background:#25D366}.ico.ph{background:var(--teal)}.ico.em{background:var(--orange)}.ico.wb{background:#fff}
 .legal{margin-top:40px;padding-top:20px;border-top:1px solid #2b6488;font-size:13px;color:#bfe3ee;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 @media(max-width:760px){.ft{grid-template-columns:minmax(0,1fr)}}
 </style>
@@ -447,7 +456,14 @@ footer::before{content:"";position:absolute;left:0;right:0;top:-30px;height:31px
  <div class="wrap">
   <div class="ft">
    <div><a class="logo" href="#hero">dot<i>.</i><b>fleet</b></a><p>MOBILE CAR &amp; FLEET CARE</p><p>Tunakuja ulipo – We come to you</p></div>
-   <div><h4 data-sw="Wasiliana nasi">Contact</h4><p>WhatsApp / <span data-sw="Simu">Phone</span>: +255 676 001 788</p><p>WhatsApp: +255 747 604 186</p><p>info@dotfleet.co.tz</p><p><a href="https://dotfleet.co.tz">www.dotfleet.co.tz</a></p></div>
+   <div><h4 data-sw="Wasiliana nasi">Contact</h4>
+    <ul class="ct">
+     <li><a href="https://wa.me/255747604186" class="ci"><span class="ico wa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2a8.6 8.6 0 0 0-7.4 13l-1.2 4.4 4.5-1.2A8.6 8.6 0 1 0 12 3.2z" fill="#fff"/><path d="M9.2 7.6c.2 0 .5 0 .6.4l.8 1.9c.1.2 0 .4-.1.6l-.6.7c.6 1.2 1.6 2.2 2.9 2.9l.7-.7c.2-.2.4-.2.6-.1l1.9.9c.3.1.3.4.3.6 0 .9-.8 1.9-1.9 1.9-2.9-.3-6.3-3.6-6.6-6.6 0-1.1 1-1.9 1.9-1.9z" fill="#1b9e4b"/></svg></span><span><small>WhatsApp</small>+255 747 604 186</span></a></li>
+     <li><a href="tel:+255676001788" class="ci"><span class="ico ph"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.4 3.5l2.2.3c.4.1.7.4.8.8l.6 3c.1.4-.1.8-.4 1l-1.5 1.1a12 12 0 0 0 5.2 5.2l1.1-1.5c.2-.3.6-.5 1-.4l3 .6c.4.1.7.4.8.8l.3 2.2c.1.9-.6 1.7-1.5 1.7C10.5 18.3 5.7 13.5 5.7 5c0-.9.8-1.6 1.7-1.5z" fill="#fff"/></svg></span><span><small data-sw="Simu (kupiga)">Calls</small>+255 676 001 788</span></a></li>
+     <li><a href="mailto:info@dotfleet.co.tz" class="ci"><span class="ico em"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2.5" fill="#0B3C5D"/><path d="M4 7l8 6 8-6" fill="none" stroke="#F2B134" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><small data-sw="Barua pepe">Email</small>info@dotfleet.co.tz</span></a></li>
+     <li><a href="https://dotfleet.co.tz" class="ci"><span class="ico wb"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="#0B3C5D" stroke-width="2"/><path d="M3.5 12h17M12 3.5c2.6 2.4 3.6 5.2 3.6 8.5s-1 6.1-3.6 8.5c-2.6-2.4-3.6-5.2-3.6-8.5s1-6.1 3.6-8.5z" fill="none" stroke="#0B3C5D" stroke-width="2"/><circle cx="18" cy="6" r="2.6" fill="#F2B134"/></svg></span><span><small data-sw="Tovuti">Website</small>www.dotfleet.co.tz</span></a></li>
+    </ul>
+   </div>
    <div><h4 data-sw="Tunapatikana">Where we work</h4><p data-sw="Tunapatikana Dodoma pekee: nyumbani, ofisini na maegesho ya taasisi.">Dodoma only: homes, offices and institutional car parks.</p></div>
   </div>
   <div class="legal"><span>DOT.FLEET TZ · BRELA Reg. No. 725668</span><span>© <span id="yr">2027</span> dot.fleet</span></div>
@@ -497,7 +513,7 @@ footer::before{content:"";position:absolute;left:0;right:0;top:-30px;height:31px
 <script>
 {
 /* Support chat: answers common questions here, hands everything else to WhatsApp. Edit answers in FAQ. */
-const WA='255676001788';
+const WA='255747604186'; /* WhatsApp number for the website */
 const $=i=>document.getElementById(i);
 const L=()=>document.documentElement.lang==='sw'?'sw':'en';
 const UI={en:{title:'dot.fleet support',sub:'Quick answers · our team replies on WhatsApp',ph:'Type your question…',hi:'Hi! I\'m the dot.fleet helper. Ask me about prices, booking, where we work or fleet contracts. For anything else I\'ll connect you to our team on WhatsApp.',miss:'Good question. Our team can answer that best. Tap below to send it to us on WhatsApp.',wa:'Ask on WhatsApp',hello:'Hello dot.fleet, I have a question from your website:'},
@@ -518,7 +534,7 @@ const FAQ=[
  {k:/detail|deep clean|polish|interior|usafi wa kina/i,chip:['Detailing','Usafi wa kina'],
   a:['Detailing (TZS 130,000 for a car) is a deep clean inside and out to bring the finish back to its best.','Usafi wa kina (TZS 130,000 kwa gari) ni usafi wa kina ndani na nje ili gari lirudi kung\'aa.']},
  {k:/human|person|someone|agent|talk|call|phone|number|contact|mtu|ongea|piga|simu|namba|wasiliana/i,chip:['Talk to us','Ongea nasi'],
-  a:['Reach our team on WhatsApp or phone:\n• +255 676 001 788\n• +255 747 604 186 (WhatsApp)\n• info@dotfleet.co.tz','Wasiliana na timu yetu WhatsApp au simu:\n• +255 676 001 788\n• +255 747 604 186 (WhatsApp)\n• info@dotfleet.co.tz'],wa:true},
+  a:['Reach our team:\n• WhatsApp: +255 747 604 186\n• Calls: +255 676 001 788\n• Email: info@dotfleet.co.tz','Wasiliana na timu yetu:\n• WhatsApp: +255 747 604 186\n• Simu (kupiga): +255 676 001 788\n• Barua pepe: info@dotfleet.co.tz'],wa:true},
  {k:/^(hi|hello|hey|habari|mambo|salama|jambo|hujambo|niaje|shikamoo)\b/i,
   a:['Hello! How can I help you today?','Habari! Nikusaidie nini leo?']}
 ];
@@ -567,7 +583,7 @@ setTimeout(()=>$('chatHint')?.remove(),9000);
 
 <script>
 {
-const WA='255676001788';
+const WA='255747604186'; /* WhatsApp number for the website */
 const SERVICES=[
  {id:'car',en:'Car normal wash (saloon, SUV)',sw:'Uoshaji wa kawaida – gari (saloon, SUV)',price:16000},
  {id:'moto',en:'Motorcycle normal wash',sw:'Uoshaji wa kawaida – pikipiki',price:10000},
