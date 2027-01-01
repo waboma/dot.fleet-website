@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>dot.fleet – Mobile car wash in Dodoma</title>
-<meta name="claude:search" content="A one-page illustrated website for dot.fleet, a mobile car and fleet wash in Dodoma. A flat poster-style sunrise scene shows a smiling orange dot washing a black luxury SUV under baobabs, with a dusty-to-clean slider, a road that draws itself through four steps, fleet section, WhatsApp booking and a support chat. Navy, teal and orange, English and Swahili, New Year 2027 greeting. Also: landing page, illustrated business site.">
+<meta name="claude:search" content="A one-page illustrated website for dot.fleet, a mobile car and fleet wash in Dodoma. A flat poster-style sunrise scene shows a smiling orange dot washing a black luxury SUV under baobabs, with a dusty-to-clean slider, a road that draws itself through four steps, fleet section, booking by WhatsApp or email, a contact form and a support chat. Navy, teal and orange, English and Swahili, New Year 2027 greeting. Also: landing page, illustrated business site.">
 <meta name="description" content="dot.fleet: mobile car wash and detailing in Dodoma (car wash in Dodoma, kuosha magari Dodoma). We come to your office, home or fleet yard. Tunakuja ulipo.">
 <meta name="theme-color" content="#0B3C5D">
 <link rel="icon" type="image/png" href="favicon.png">
@@ -112,6 +112,7 @@ header.s{background:rgba(255,255,255,.92);backdrop-filter:blur(10px);-webkit-bac
    <a href="#how" data-sw="Jinsi inavyofanya kazi">How it works</a>
    <a href="#fleet" data-sw="Magari ya taasisi">Fleet</a>
    <a href="#book" data-sw="Agiza">Book</a>
+   <a href="#contact" data-sw="Wasiliana">Contact</a>
   </nav>
   <button id="lang" type="button" aria-label="Switch language"><b>EN</b> / SW</button>
  </div>
@@ -400,6 +401,17 @@ section.s{padding:100px 0}
 .f input:focus{border-color:var(--teal)}
 .tot{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:10px;margin-bottom:20px}
 .tot span{color:var(--soft);font-weight:600}.tot strong{font:800 36px Poppins,sans-serif;color:var(--navy)}
+.f .w{grid-column:1/-1}.locbox{display:grid;gap:10px}
+.locbox label{display:grid;gap:6px;font-size:13px;font-weight:600;color:var(--soft)}
+.locrow{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px}
+.pinbtn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px 0 10px;border-radius:999px;border:2px solid var(--navy);background:#fff;color:var(--navy);font:600 14px Inter,sans-serif;cursor:pointer;transition:background .2s}
+.pinbtn:hover{background:#fff4d9}.pinbtn svg{width:24px;height:24px}
+.pinbtn.on{background:#e8f8ee;border-color:#1b8a4a;color:#1b8a4a}
+.maplink{font-size:14px;font-weight:600;color:var(--dteal)}
+.stat a{color:inherit}
+.sendrow{display:flex;flex-wrap:wrap;gap:14px}
+.btn:disabled{opacity:.45;cursor:not-allowed;transform:none}
+.stat{margin:12px 0 0;font-weight:600;font-size:14px;min-height:1em}.stat.ok{color:#1b8a4a}.stat.err{color:#c0392b}
 #send[aria-disabled=true]{opacity:.45;pointer-events:none}
 .note{font-size:13px;color:var(--soft);margin:14px 0 0}
 .bkart{text-align:center}
@@ -419,14 +431,68 @@ section.s{padding:100px 0}
   <form class="form rv" id="bf">
    <div id="rows"></div>
    <div class="f">
-    <label class="w"><span data-sw="Mahali (eneo, jengo au maelekezo)">Location (area, building or directions)</span><input id="loc" type="text" autocomplete="street-address"></label>
+    <div class="w locbox">
+     <label><span data-sw="Mahali (eneo, jengo, maelekezo au kiungo cha Google Maps)">Location (area, building, directions or a Google Maps link)</span><input id="loc" type="text" autocomplete="street-address"></label>
+     <div class="locrow">
+      <button type="button" class="pinbtn" id="gps"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z" fill="#e2473b"/><circle cx="12" cy="10" r="2.8" fill="#fff"/></svg><span data-sw="Tumia mahali nilipo sasa">Use my current location</span></button>
+      <a class="maplink" href="https://www.google.com/maps/@-6.1630,35.7516,13z" target="_blank" rel="noopener" data-sw="Fungua Google Maps">Open Google Maps</a>
+     </div>
+     <p class="stat" id="gStat" role="status"></p>
+     <input type="hidden" id="geo">
+    </div>
     <label><span data-sw="Tarehe">Date</span><input id="dt" type="date"></label>
     <label><span data-sw="Muda">Time</span><input id="tm" type="time"></label>
-    <label class="w"><span data-sw="Jina lako">Your name</span><input id="nm" type="text" autocomplete="name"></label>
+    <label><span data-sw="Jina lako">Your name</span><input id="nm" type="text" autocomplete="name"></label>
+    <label><span data-sw="Namba ya simu">Phone number</span><input id="ph" type="tel" autocomplete="tel" inputmode="tel"></label>
    </div>
    <div class="tot"><span data-sw="Jumla ya makadirio">Estimated total</span><strong id="total">TZS 0</strong></div>
-   <a class="btn o" id="send" href="#" aria-disabled="true" data-sw="Tuma kwa WhatsApp">Send on WhatsApp</a>
+   <div class="sendrow">
+    <a class="btn o" id="send" href="#" aria-disabled="true" data-sw="Tuma kwa WhatsApp">Send on WhatsApp</a>
+    <button class="btn l" id="sendMail" type="button" disabled data-sw="Tuma kwa barua pepe">Send by email</button>
+   </div>
+   <p class="stat" id="bStat" role="status"></p>
    <p class="note" data-sw="Bei kwa shilingi za Tanzania. Bei ya mwisho inathibitishwa kwenye WhatsApp. Tunapatikana Dodoma pekee.">Prices in Tanzanian shillings. The final price is confirmed on WhatsApp. We serve Dodoma only.</p>
+  </form>
+ </div>
+</section>
+
+<style>
+#contact{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+#contact .head p{color:#bfe3ee}
+.cgrid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:46px;align-items:center}
+.env{position:relative;max-width:360px}
+.env svg{width:100%;height:auto;display:block}
+.fly{animation:fly 4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes fly{50%{transform:translate(8px,-14px) rotate(4deg)}}
+.cform{background:#fff;color:var(--navy);border-radius:30px;padding:30px 28px;box-shadow:8px 8px 0 var(--orange)}
+.cform .f{margin:0 0 18px}
+.cform textarea{min-height:120px;border-radius:14px;border:2px solid #cfe2ea;padding:12px 14px;font:16px Inter,sans-serif;color:var(--navy);resize:vertical}
+.cform textarea:focus{border-color:var(--teal)}
+.hp{position:absolute;left:-9999px}
+@media(max-width:900px){.cgrid{grid-template-columns:minmax(0,1fr)}.env{max-width:220px}}
+</style>
+<section class="s" id="contact">
+ <div class="wrap cgrid">
+  <div>
+   <div class="head rv">
+    <h2 data-sw="Tuandikie barua pepe">Send us a message</h2>
+    <p data-sw="Swali, ombi la nukuu au maoni? Jaza fomu hii, nasi tutaipokea moja kwa moja kwenye barua pepe yetu.">A question, a quote request or feedback? Fill in this form and it lands straight in our inbox.</p>
+   </div>
+   <div class="env rv"><svg viewBox="0 0 300 220" aria-hidden="true">
+    <path d="M20,190 Q90,150 150,170 T290,150" fill="none" stroke="#2b6488" stroke-width="3" stroke-dasharray="8 10"/>
+    <g class="fly"><rect x="70" y="40" width="170" height="115" rx="14" fill="#fff"/><path d="M76,48 L155,110 L234,48" fill="none" stroke="#F2B134" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><path d="M76,150 L130,100 M234,150 L180,100" stroke="#cfe2ea" stroke-width="5" stroke-linecap="round"/><use href="#dotguy" x="200" y="8" width="64" height="64"/></g>
+   </svg></div>
+  </div>
+  <form class="cform rv" id="cf" novalidate>
+   <div class="f">
+    <label><span data-sw="Jina">Name</span><input id="cN" type="text" autocomplete="name" required></label>
+    <label><span data-sw="Namba ya simu">Phone number</span><input id="cP" type="tel" autocomplete="tel" inputmode="tel"></label>
+    <label class="w"><span data-sw="Barua pepe (si lazima)">Email (optional)</span><input id="cE" type="email" autocomplete="email"></label>
+    <label class="w"><span data-sw="Ujumbe">Message</span><textarea id="cM" required></textarea></label>
+    <input class="hp" id="cHp" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+   </div>
+   <button class="btn o" id="cSend" type="submit" data-sw="Tuma ujumbe">Send message</button>
+   <p class="stat" id="cStat" role="status"></p>
   </form>
  </div>
 </section>
@@ -449,6 +515,9 @@ footer::before{content:"";position:absolute;left:0;right:0;top:-30px;height:31px
 .ci:hover .ico{transform:rotate(-8deg) scale(1.08)}
 .ico svg{width:26px;height:26px}
 .ico.wa{background:#25D366}.ico.ph{background:var(--teal)}.ico.em{background:var(--orange)}.ico.wb{background:#fff}
+.fmap{margin:14px 0 10px;border-radius:18px;overflow:hidden;border:2px solid #2b6488;height:170px;background:#0f4b72 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath d='M0 20h40M20 0v40' stroke='%232b6488' stroke-width='1'/%3E%3C/svg%3E") 0 0/28px}
+.fmap iframe{width:100%;height:100%;border:0;display:block}
+.ico.mp{background:#fff}
 .legal{margin-top:40px;padding-top:20px;border-top:1px solid #2b6488;font-size:13px;color:#bfe3ee;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 @media(max-width:760px){.ft{grid-template-columns:minmax(0,1fr)}}
 </style>
@@ -464,7 +533,10 @@ footer::before{content:"";position:absolute;left:0;right:0;top:-30px;height:31px
      <li><a href="https://dotfleet.co.tz" class="ci"><span class="ico wb"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="#0B3C5D" stroke-width="2"/><path d="M3.5 12h17M12 3.5c2.6 2.4 3.6 5.2 3.6 8.5s-1 6.1-3.6 8.5c-2.6-2.4-3.6-5.2-3.6-8.5s1-6.1 3.6-8.5z" fill="none" stroke="#0B3C5D" stroke-width="2"/><circle cx="18" cy="6" r="2.6" fill="#F2B134"/></svg></span><span><small data-sw="Tovuti">Website</small>www.dotfleet.co.tz</span></a></li>
     </ul>
    </div>
-   <div><h4 data-sw="Tunapatikana">Where we work</h4><p data-sw="Tunapatikana Dodoma pekee: nyumbani, ofisini na maegesho ya taasisi.">Dodoma only: homes, offices and institutional car parks.</p></div>
+   <div><h4 data-sw="Tunapatikana">Where we work</h4><p data-sw="Tunapatikana Dodoma pekee: nyumbani, ofisini na maegesho ya taasisi.">Dodoma only: homes, offices and institutional car parks.</p>
+    <div class="fmap"><iframe title="Map of Dodoma" src="https://www.google.com/maps?q=Dodoma,+Tanzania&amp;z=12&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+    <a class="ci" href="https://www.google.com/maps/place/Dodoma,+Tanzania" target="_blank" rel="noopener"><span class="ico mp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z" fill="#e2473b"/><circle cx="12" cy="10" r="2.8" fill="#fff"/></svg></span><span><small data-sw="Google Maps">Google Maps</small><span data-sw="Fungua Dodoma kwenye ramani">Open Dodoma on the map</span></span></a>
+   </div>
   </div>
   <div class="legal"><span>DOT.FLEET TZ · BRELA Reg. No. 725668</span><span>© <span id="yr">2027</span> dot.fleet</span></div>
  </div>
@@ -638,9 +710,11 @@ function update(){
  $('total').textContent=fmt(total);
  const t=T[lang];
  const extra=[['loc',t.loc],['dt',t.dt],['tm',t.tm],['nm',t.nm]].map(([i,l])=>$(i).value.trim()?`${l}: ${$(i).value.trim()}`:'').filter(Boolean);
+ const geo=$('geo').value;if(geo)extra.push((lang==='en'?'Map pin: ':'Ramani: ')+geo);
  const msg=[t.hi,...lines,'',...extra,`${t.tot}: ${fmt(total)}`].join('\n');
  $('send').href='https://wa.me/'+WA+'?text='+encodeURIComponent(msg);
  $('send').setAttribute('aria-disabled',total?'false':'true');
+ $('sendMail').disabled=!total;
 }
 $('rows').addEventListener('click',e=>{
  const b=e.target.closest('button[data-k]');if(!b)return;
@@ -656,6 +730,52 @@ function setFq(){
 }
 setFq();update();
 
+
+/* email: sent through FormSubmit (free, no server). Change MAIL if the inbox changes. */
+const MAIL='info@dotfleet.co.tz';
+const M={en:{need:'Please add your name and phone number first.',needMsg:'Please add your name and a message.',sending:'Sending…',ok:'Thank you! Your request has reached our inbox. We will get back to you soon.',err:'Sorry, it did not go through. Please try again or use WhatsApp.'},
+ sw:{need:'Tafadhali weka jina na namba ya simu kwanza.',needMsg:'Tafadhali weka jina na ujumbe.',sending:'Inatuma…',ok:'Asante! Ombi lako limefika kwenye barua pepe yetu. Tutakujibu hivi karibuni.',err:'Samahani, haijatumwa. Jaribu tena au tumia WhatsApp.'}};
+function stat(el,msg,cls){el.textContent=msg;el.className='stat'+(cls?' '+cls:'')}
+async function sendMail(data,btn,st){
+ btn.disabled=true;stat(st,M[lang].sending);
+ try{
+  const r=await fetch('https://formsubmit.co/ajax/'+MAIL,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({...data,_template:'table',_captcha:'false'})});
+  const j=await r.json().catch(()=>({}));
+  if(!r.ok||String(j.success)==='false')throw new Error(j.message||r.status);
+  stat(st,M[lang].ok,'ok');return true;
+ }catch(e){stat(st,M[lang].err,'err');return false}
+ finally{btn.disabled=false}
+}
+$('sendMail').addEventListener('click',async()=>{
+ const nm=$('nm').value.trim(),ph=$('ph').value.trim();
+ if(!nm||!ph){stat($('bStat'),M[lang].need,'err');return}
+ const lines=SERVICES.map(s=>[s,parseInt($('q-'+s.id).value)||0]).filter(x=>x[1]>0).map(([s,q])=>`${q} × ${s.en} (${fmt(q*s.price)})`);
+ const ok=await sendMail({_subject:'New booking request – dot.fleet website',Name:nm,Phone:ph,Services:lines.join('; '),'Estimated total':$('total').textContent,Location:$('loc').value.trim(),'Map pin':$('geo').value,Date:$('dt').value,Time:$('tm').value,Language:lang.toUpperCase()},$('sendMail'),$('bStat'));
+ if(ok){SERVICES.forEach(s=>$('q-'+s.id).value=0);['loc','dt','tm','nm','ph','geo'].forEach(i=>$(i).value='');$('gps').classList.remove('on');$('gStat').textContent='';update()}
+});
+$('cf').addEventListener('submit',async e=>{
+ e.preventDefault();
+ if($('cHp').value)return;
+ const n=$('cN').value.trim(),m=$('cM').value.trim();
+ if(!n||!m){stat($('cStat'),M[lang].needMsg,'err');return}
+ const ok=await sendMail({_subject:'New message – dot.fleet website',Name:n,Phone:$('cP').value.trim(),Email:$('cE').value.trim(),Message:m,Language:lang.toUpperCase()},$('cSend'),$('cStat'));
+ if(ok)$('cf').reset();
+});
+
+/* "Use my current location": adds a Google Maps pin link to the booking */
+const G={en:{wait:'Finding your location…',ok:'Location pin added. ',view:'Check it on the map',no:'Could not get your location. Please type it, or paste a Google Maps link.',deny:'Location access was blocked. Please type your location, or paste a Google Maps link.'},
+ sw:{wait:'Tunatafuta mahali ulipo…',ok:'Pini ya mahali imeongezwa. ',view:'Iangalie kwenye ramani',no:'Imeshindikana kupata mahali ulipo. Andika mahali, au bandika kiungo cha Google Maps.',deny:'Ruhusa ya mahali imezuiwa. Andika mahali, au bandika kiungo cha Google Maps.'}};
+$('gps').addEventListener('click',()=>{
+ const st=$('gStat');
+ if(!navigator.geolocation){stat(st,G[lang].no,'err');return}
+ stat(st,G[lang].wait);
+ navigator.geolocation.getCurrentPosition(p=>{
+  const u='https://www.google.com/maps?q='+p.coords.latitude.toFixed(6)+','+p.coords.longitude.toFixed(6);
+  $('geo').value=u;$('gps').classList.add('on');
+  st.className='stat ok';st.textContent=G[lang].ok;const a=document.createElement('a');a.href=u;a.target='_blank';a.rel='noopener';a.textContent=G[lang].view;st.appendChild(a);
+  update();
+ },e=>stat(st,e.code===1?G[lang].deny:G[lang].no,'err'),{enableHighAccuracy:true,timeout:15000,maximumAge:60000});
+});
 /* header, reveal */
 addEventListener('scroll',()=>$('top').classList.toggle('s',scrollY>20),{passive:true});
 const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
