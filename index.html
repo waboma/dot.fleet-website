@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>dot.fleet – Mobile car wash in Dodoma</title>
-<meta name="claude:search" content="A one-page illustrated website for dot.fleet, a mobile car and fleet wash in Dodoma. A flat poster-style sunrise scene shows a smiling orange dot washing a black luxury SUV under baobabs, with a dusty-to-clean slider, a road that draws itself through four steps, fleet section, booking by WhatsApp or email, a contact form and a support chat. Navy, teal and orange, English and Swahili, New Year 2027 greeting. Also: landing page, illustrated business site.">
+<meta name="claude:search" content="A one-page illustrated website for dot.fleet, a mobile car and fleet wash in Dodoma. A flat poster-style sunrise scene shows a smiling orange dot washing a black luxury SUV under baobabs, with a dusty-to-clean slider, a road that draws itself through four steps, fleet section, WhatsApp booking, a fleet quote form, a contact form and a support chat. Navy, teal and orange, English and Swahili, New Year 2027 greeting. Also: landing page, illustrated business site.">
 <meta name="description" content="dot.fleet: mobile car wash and detailing in Dodoma (car wash in Dodoma, kuosha magari Dodoma). We come to your office, home or fleet yard. Tunakuja ulipo.">
 <meta name="theme-color" content="#0B3C5D">
 <link rel="icon" type="image/png" href="favicon.png">
@@ -355,6 +355,17 @@ section.s{padding:100px 0}
 .fl ul{list-style:none;padding:0;margin:20px 0 32px;display:grid;gap:14px}
 .fl li{display:flex;gap:14px;align-items:flex-start;font-size:16px}
 .fl li::before{content:"";flex:none;width:22px;height:22px;margin-top:1px;border-radius:50%;background:var(--orange) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12l4 4 8-8' stroke='%230B3C5D' stroke-width='3' fill='none' stroke-linecap='round'/%3E%3C/svg%3E") center/14px no-repeat}
+.fform{grid-column:1/-1;background:#fff;border:2px solid var(--navy);border-radius:30px;box-shadow:8px 8px 0 var(--teal);padding:30px 28px;margin-top:10px}
+.fhead h3{font-size:26px;font-weight:800}.fhead p{color:var(--soft);margin:8px 0 20px}
+.fform select,.fform textarea,.cform select{height:50px;border-radius:14px;border:2px solid #cfe2ea;padding:0 12px;font:16px Inter,sans-serif;color:var(--navy);background:#fff}
+.fform textarea{height:auto;min-height:90px;padding:12px 14px;resize:vertical}
+.fform select:focus,.fform textarea:focus{border-color:var(--teal)}
+.vgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:12px;margin:6px 0 10px}
+.vc{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 10px 10px 16px;border:2px dashed #cfe2ea;border-radius:18px}
+.vc span{font-weight:600;font-size:14px}
+.vtot{display:flex;justify-content:flex-end;align-items:baseline;gap:12px;margin:0 0 18px;color:var(--soft);font-weight:600}
+.vtot b{font:800 30px Poppins,sans-serif;color:var(--navy)}
+#fq[aria-disabled=true]{opacity:.45;pointer-events:none}
 @media(max-width:900px){.fl{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="s" id="fleet">
@@ -378,8 +389,27 @@ section.s{padding:100px 0}
     <li data-sw="Madereva hawapotezi muda kwenye foleni ya car wash">Drivers don't lose hours queueing at a car wash</li>
     <li data-sw="Ankara ya kila mwezi kutoka DOT.FLEET TZ">A monthly invoice from DOT.FLEET TZ</li>
    </ul>
-   <a class="btn n" id="fq" href="#" data-sw="Omba nukuu ya magari">Request a fleet quote</a>
+   <a class="btn n" href="#fleetform" data-sw="Jaza ombi la magari">Fill in a fleet request</a>
   </div>
+  <form class="fform rv" id="fleetform" novalidate>
+   <div class="fhead"><h3 data-sw="Ombi la nukuu ya magari ya taasisi">Fleet quote request</h3><p data-sw="Jaza taarifa hizi, nasi tutapokea ombi lako kamili kwenye WhatsApp.">Fill in these details and your full request arrives with us on WhatsApp.</p></div>
+   <div class="f">
+    <label class="w"><span data-sw="Jina la taasisi / kampuni *">Organisation / company name *</span><input id="fOrg" type="text" autocomplete="organization"></label>
+    <label><span data-sw="Mtu wa kuwasiliana">Contact person</span><input id="fName" type="text" autocomplete="name"></label>
+    <label><span data-sw="Cheo / idara">Position / department</span><input id="fRole" type="text" autocomplete="organization-title"></label>
+   </div>
+   <div class="vgrid" id="vrows"></div>
+   <div class="vtot"><span data-sw="Jumla ya magari">Total vehicles</span><b id="fTot">0</b></div>
+   <div class="f">
+    <label><span data-sw="Huduma">Service</span><select id="fSvc"></select></label>
+    <label><span data-sw="Mara ngapi">How often</span><select id="fFreq"></select></label>
+    <label class="w"><span data-sw="Magari yanaegeshwa wapi Dodoma?">Where do the vehicles park in Dodoma?</span><input id="fLoc" type="text"></label>
+    <label class="w"><span data-sw="Siku / muda unaopendelea">Preferred days / time</span><input id="fWhen" type="text"></label>
+    <label class="w"><span data-sw="Maelezo mengine (si lazima)">Other details (optional)</span><textarea id="fNote"></textarea></label>
+   </div>
+   <a class="btn o" id="fq" href="#" aria-disabled="true" data-sw="Tuma ombi kwa WhatsApp">Send fleet request on WhatsApp</a>
+   <p class="note" id="fHint" data-sw="Weka jina la taasisi na angalau gari moja ili kutuma.">Add the organisation name and at least one vehicle to send.</p>
+  </form>
  </div>
 </section>
 
@@ -442,15 +472,12 @@ section.s{padding:100px 0}
     </div>
     <label><span data-sw="Tarehe">Date</span><input id="dt" type="date"></label>
     <label><span data-sw="Muda">Time</span><input id="tm" type="time"></label>
-    <label><span data-sw="Jina lako">Your name</span><input id="nm" type="text" autocomplete="name"></label>
-    <label><span data-sw="Namba ya simu">Phone number</span><input id="ph" type="tel" autocomplete="tel" inputmode="tel"></label>
+    <label class="w"><span data-sw="Jina lako">Your name</span><input id="nm" type="text" autocomplete="name"></label>
    </div>
    <div class="tot"><span data-sw="Jumla ya makadirio">Estimated total</span><strong id="total">TZS 0</strong></div>
    <div class="sendrow">
     <a class="btn o" id="send" href="#" aria-disabled="true" data-sw="Tuma kwa WhatsApp">Send on WhatsApp</a>
-    <button class="btn l" id="sendMail" type="button" disabled data-sw="Tuma kwa barua pepe">Send by email</button>
    </div>
-   <p class="stat" id="bStat" role="status"></p>
    <p class="note" data-sw="Bei kwa shilingi za Tanzania. Bei ya mwisho inathibitishwa kwenye WhatsApp. Tunapatikana Dodoma pekee.">Prices in Tanzanian shillings. The final price is confirmed on WhatsApp. We serve Dodoma only.</p>
   </form>
  </div>
@@ -600,7 +627,7 @@ const FAQ=[
   a:['We serve Dodoma only, and we come to you: your home, your office or your institution\'s car park.','Tunapatikana Dodoma pekee, na tunakuja ulipo: nyumbani, ofisini au kwenye maegesho ya taasisi yako.']},
  {k:/fleet|company|ministry|office cars|institution|contract|corporate|wizara|kampuni|taasisi|mkataba|magari mengi/i,chip:['Fleet contracts','Magari ya taasisi'],link:'#fleet',
   a:['We wash whole fleets for ministries and companies where the vehicles park, on a set schedule with one monthly invoice from DOT.FLEET TZ. Prices depend on fleet size and how often you need us.','Tunaosha magari ya wizara na makampuni yakiwa kwenye maegesho yao, kwa ratiba maalum na ankara moja ya kila mwezi kutoka DOT.FLEET TZ. Bei inategemea idadi ya magari na mara ngapi.'],
-  btn:['Request a fleet quote','Omba nukuu']},
+  btn:['Fill in a fleet request','Jaza ombi la magari']},
  {k:/pay|payment|mpesa|m-pesa|cash|bank|tigo|airtel|lipa|malipo|pesa|fedha/i,chip:['Payment','Malipo'],
   a:['You can pay by mobile money, bank transfer or cash.','Unaweza kulipa kwa pesa ya simu, kuhamisha benki au taslimu.']},
  {k:/detail|deep clean|polish|interior|usafi wa kina/i,chip:['Detailing','Usafi wa kina'],
@@ -628,7 +655,7 @@ function answer(q){
  if(!f){botSay(UI[L()].miss,{label:UI[L()].wa,href:waLink(q),wa:true});return}
  let extra=null;
  if(f.wa)extra={label:UI[L()].wa,href:waLink(''),wa:true};
- else if(f.link==='#fleet')extra={label:f.btn[i],href:document.getElementById('fq').href,wa:true};
+ else if(f.link==='#fleet')extra={label:f.btn[i],href:'#fleetform',local:true};
  else if(f.link)extra={label:f.btn[i],href:f.link,local:true};
  botSay(f.a[i],extra);
 }
@@ -714,7 +741,6 @@ function update(){
  const msg=[t.hi,...lines,'',...extra,`${t.tot}: ${fmt(total)}`].join('\n');
  $('send').href='https://wa.me/'+WA+'?text='+encodeURIComponent(msg);
  $('send').setAttribute('aria-disabled',total?'false':'true');
- $('sendMail').disabled=!total;
 }
 $('rows').addEventListener('click',e=>{
  const b=e.target.closest('button[data-k]');if(!b)return;
@@ -724,17 +750,38 @@ $('rows').addEventListener('click',e=>{
 });
 $('bf').addEventListener('input',update);
 $('bf').addEventListener('submit',e=>e.preventDefault());
+/* fleet request: every field goes into the WhatsApp message */
+const VEH=[{id:'sal',en:'Saloon / sedan',sw:'Saloon'},{id:'suv',en:'SUV / 4x4',sw:'SUV / 4x4'},{id:'pick',en:'Pickup / van',sw:'Pickup / van'},{id:'bus',en:'Bus / truck',sw:'Basi / lori'},{id:'moto',en:'Motorcycle',sw:'Pikipiki'}];
+const SVC=[{en:'Normal wash',sw:'Uoshaji wa kawaida'},{en:'Detailing',sw:'Usafi wa kina (detailing)'},{en:'Both',sw:'Zote mbili'}];
+const FREQ=[{en:'Weekly',sw:'Kila wiki'},{en:'Every two weeks',sw:'Kila wiki mbili'},{en:'Monthly',sw:'Kila mwezi'},{en:'One-off (once)',sw:'Mara moja tu'},{en:'Not sure yet',sw:'Bado sijaamua'}];
+$('vrows').innerHTML=VEH.map(v=>`<div class="vc"><span data-sw="${v.sw}">${v.en}</span><div class="stp"><button type="button" data-v="${v.id}" data-d="-1" aria-label="Fewer">−</button><input id="v-${v.id}" type="number" min="0" max="999" value="0" inputmode="numeric" aria-label="${v.en}"><button type="button" data-v="${v.id}" data-d="1" aria-label="More">+</button></div></div>`).join('');
+const opts=(el,list)=>{const k=el.selectedIndex<0?0:el.selectedIndex;el.innerHTML=list.map(o=>`<option>${o[lang]}</option>`).join('');el.selectedIndex=k};
+function fleetOpts(){opts($('fSvc'),SVC);opts($('fFreq'),FREQ)}
+fleetOpts();
+document.querySelectorAll('#vrows [data-sw]').forEach(e=>{e.dataset.en=e.textContent;tr.push(e)});
+$('vrows').addEventListener('click',e=>{const b=e.target.closest('button[data-v]');if(!b)return;const i=$('v-'+b.dataset.v);
+ i.value=Math.max(0,Math.min(999,(parseInt(i.value)||0)+ +b.dataset.d));i.dispatchEvent(new Event('input',{bubbles:true}))});
 function setFq(){
- const m=lang==='en'?'Hello dot.fleet, I would like a fleet washing quote.\nOrganisation:\nNumber of vehicles:\nHow often:\nLocation (Dodoma):':'Habari dot.fleet, ningependa nukuu ya kuosha magari ya taasisi.\nTaasisi:\nIdadi ya magari:\nMara ngapi:\nMahali (Dodoma):';
- $('fq').href='https://wa.me/'+WA+'?text='+encodeURIComponent(m);
+ const en=lang==='en',val=i=>$(i).value.trim();
+ const counts=VEH.map(v=>[v,Math.max(0,parseInt($('v-'+v.id).value)||0)]).filter(x=>x[1]>0);
+ const total=counts.reduce((a,x)=>a+x[1],0);$('fTot').textContent=total;
+ const L=en?{hi:'Hello dot.fleet, we would like a fleet washing quote.',org:'Organisation',nm:'Contact person',role:'Position',veh:'Vehicles',tot:'Total',svc:'Service',fr:'How often',loc:'Parking location (Dodoma)',when:'Preferred days/time',note:'Other details'}
+          :{hi:'Habari dot.fleet, tungependa nukuu ya kuosha magari ya taasisi.',org:'Taasisi',nm:'Mtu wa kuwasiliana',role:'Cheo',veh:'Magari',tot:'Jumla',svc:'Huduma',fr:'Mara ngapi',loc:'Mahali yanapoegeshwa (Dodoma)',when:'Siku/muda',note:'Maelezo mengine'};
+ const row=(k,v)=>v?`${k}: ${v}`:'';
+ const msg=[L.hi,'',row(L.org,val('fOrg')),row(L.nm,val('fName')),row(L.role,val('fRole')),'',`${L.veh}:`,...counts.map(([v,q])=>`• ${v[lang]}: ${q}`),`${L.tot}: ${total}`,'',row(L.svc,$('fSvc').value),row(L.fr,$('fFreq').value),row(L.loc,val('fLoc')),row(L.when,val('fWhen')),row(L.note,val('fNote'))].filter((x,i,a)=>x!==''||(a[i-1]!==''&&i>0)).join('\n').replace(/\n{3,}/g,'\n\n').trim();
+ $('fq').href='https://wa.me/'+WA+'?text='+encodeURIComponent(msg);
+ const ready=!!val('fOrg')&&total>0;$('fq').setAttribute('aria-disabled',ready?'false':'true');$('fHint').hidden=ready;
 }
+$('fleetform').addEventListener('input',setFq);$('fleetform').addEventListener('change',setFq);
+$('fleetform').addEventListener('submit',e=>e.preventDefault());
+$('lang').addEventListener('click',()=>{fleetOpts();setFq()});
 setFq();update();
 
 
 /* email: sent through FormSubmit (free, no server). Change MAIL if the inbox changes. */
 const MAIL='info@dotfleet.co.tz';
-const M={en:{need:'Please add your name and phone number first.',needMsg:'Please add your name and a message.',sending:'Sending…',ok:'Thank you! Your request has reached our inbox. We will get back to you soon.',err:'Sorry, it did not go through. Please try again or use WhatsApp.'},
- sw:{need:'Tafadhali weka jina na namba ya simu kwanza.',needMsg:'Tafadhali weka jina na ujumbe.',sending:'Inatuma…',ok:'Asante! Ombi lako limefika kwenye barua pepe yetu. Tutakujibu hivi karibuni.',err:'Samahani, haijatumwa. Jaribu tena au tumia WhatsApp.'}};
+const M={en:{needMsg:'Please add your name and a message.',sending:'Sending…',ok:'Thank you! Your request has reached our inbox. We will get back to you soon.',err:'Sorry, it did not go through. Please try again or use WhatsApp.'},
+ sw:{needMsg:'Tafadhali weka jina na ujumbe.',sending:'Inatuma…',ok:'Asante! Ombi lako limefika kwenye barua pepe yetu. Tutakujibu hivi karibuni.',err:'Samahani, haijatumwa. Jaribu tena au tumia WhatsApp.'}};
 function stat(el,msg,cls){el.textContent=msg;el.className='stat'+(cls?' '+cls:'')}
 async function sendMail(data,btn,st){
  btn.disabled=true;stat(st,M[lang].sending);
@@ -746,13 +793,6 @@ async function sendMail(data,btn,st){
  }catch(e){stat(st,M[lang].err,'err');return false}
  finally{btn.disabled=false}
 }
-$('sendMail').addEventListener('click',async()=>{
- const nm=$('nm').value.trim(),ph=$('ph').value.trim();
- if(!nm||!ph){stat($('bStat'),M[lang].need,'err');return}
- const lines=SERVICES.map(s=>[s,parseInt($('q-'+s.id).value)||0]).filter(x=>x[1]>0).map(([s,q])=>`${q} × ${s.en} (${fmt(q*s.price)})`);
- const ok=await sendMail({_subject:'New booking request – dot.fleet website',Name:nm,Phone:ph,Services:lines.join('; '),'Estimated total':$('total').textContent,Location:$('loc').value.trim(),'Map pin':$('geo').value,Date:$('dt').value,Time:$('tm').value,Language:lang.toUpperCase()},$('sendMail'),$('bStat'));
- if(ok){SERVICES.forEach(s=>$('q-'+s.id).value=0);['loc','dt','tm','nm','ph','geo'].forEach(i=>$(i).value='');$('gps').classList.remove('on');$('gStat').textContent='';update()}
-});
 $('cf').addEventListener('submit',async e=>{
  e.preventDefault();
  if($('cHp').value)return;
